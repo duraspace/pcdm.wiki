@@ -143,3 +143,61 @@ To improve usability and performance of sorting, an Object with ordered member O
 * Files cannot be ordered within a Work
 * Administrative Sets must not contain Administrative Sets (question)
 * It is possible to have a File associated with a Proxy, for example to model a collection specific thumbnail, however support for this is not required by the application profile. (question)
+
+## WebACL
+
+WebACLs are used to specify what actions users can perform on resources. Each ACL is created as its own resource which links to the users, resources, and actions allowed. Users and resources can both be identified individually or using classes. The WebACL ontology includes several actions (read, write, append, control). Hydra access control has historically also had a discover permission, and adopters may create new actions for permissions they wish to assign separately (e.g., download).
+
+Each Collection, Object and File instance can be assigned its own Web ACL. For example, an Object and its thumbnail image might be assigned a public ACL, but the high-resolution master image might be limited to a specific group of users.
+
+### acl:Authorization
+
+| Label | Property | Sub-property of | Range | Usage | Obligation |
+|-------|----------|-----------------|-------|-------|------------|
+| Agent | acl:agent | | foaf:Agent | Individual user this ACL applies to. | min 0, max unbounded |
+| Agent Class | acl:agentClass | | rdfs:Class | Class of users this ACL applies to. | min 0, max unbounded |
+| Mode | acl:mode | | rdfs:Class | Actions permitted by this ACL (e.g., acl:Read, acl:Write, hydra:Discover, etc.). | min 1, max unbounded |
+| Resource | acl:accessTo | | gen:InformationResource | Individual resource this ACL applies to. | min 0, max unbounded |
+| Resource Class | acl:accessToClass | | rdfs:Class | Class of resources this ACL applies to. | min 0, max unbounded |
+
+## Appendix I. Usage Guidelines
+
+Different adopters will adopt different conventions for how to use these classes. But these are some guidelines for how to structure complex objects.
+
+### Structure
+
+* Create a single Object instance and attach descriptive metadata for the work as a whole.
+* If there is only a single content file (plus derivatives), attach it directly to the Object.
+* If there are multiple content files, attach each content file and its derivatives to a separate component Object instance. This keeps derivatives from different content files clearly separated, so each content file can have its own thumbnail image, OCR text, etc.
+
+### Descriptive Metadata
+
+* For broadest interoperability, we suggest using commonly-used vocabularies like Dublin Core and FOAF for descriptive metadata.
+* In cases where these vocabularies don’t meet your needs, use them as much as possible and use other vocabularies (or create your own) to complement them.
+* Where possible, use URIs from established vocabularies when referring to names, subjects, places, and other entities that would typically have authority records in traditional library systems.
+
+### Technical Metadata
+
+The [Technical Metadata Application Profile](https://wiki.duraspace.org/display/hydra/Technical+Metadata+Application+Profile) defines properties for expressing technical metadata about files, etc.  Please use that as a definitive reference and add any comments or make changes directly on that page.
+
+General notes about Technical Metadata:
+
+* Attach technical metadata directly to File instances. This includes format information, runtime/codec/etc. details, digitization information, provenance, etc.
+* Descriptive metadata beyond a simple filename or label should be attached to the parent Object record instead.
+
+## Appendix II. Related Resources
+
+The finer points of this model and how to implement it in Fedora 4/LDP are still under active discussion. Below are the current working documents:
+
+* [Fedora Works in Fedora4 (Google Doc)](https://docs.google.com/document/d/1RI8aX8XQEk-30-Ht-DaPF5nz_VtI1-eqxUuDvF3nhv0/edit#heading=h.df8ei54bvt48)
+* [Fedora Works Examples](https://docs.google.com/spreadsheets/d/1zjADeZtD4cbp1F7ijjtndtwhT3OdqCPPh0x4Jnv9C0k/edit)
+* [Reference Mappings for Comment](https://wiki.duraspace.org/display/FF/PCDM+Mappings+-+Reference+Diagrams+for+Comment)
+
+## Prior Work
+
+This model came out of discussions at HydraConnect 2, which were fleshed out in Google Docs, Github issues, at the Hydra Developers - Making Progress Fall 2014 workshop and Code4Lib 2015. Here are some of the working documents:
+
+* [Hydra Works Shared Modeling (Google Doc)](https://docs.google.com/document/d/1o-Iq1oKN_W5NXXDQC81pxkhibOz_AhZlY7IShxPTR5M/edit)
+* [Hydra::Works Shared Modeling](https://wiki.duraspace.org/display/hydra/Hydra%3A%3AWorks+Shared+Modeling)
+* [Hydra:Works @ Code4Lib Notes](https://wiki.duraspace.org/display/hydra/Hydra%3AWorks+@+Code4Lib+Notes)
+* [Hydra::Works Github Repository (see Issues in particular where much of the initial discussions took place)](https://github.com/projecthydra-labs/hydra-works)
