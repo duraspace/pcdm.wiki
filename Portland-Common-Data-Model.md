@@ -33,3 +33,20 @@ While the HTML page describing the IANA link relations is http://www.iana.org/as
 
 # Domain Model
 
+![Domain model](https://raw.githubusercontent.com/wiki/duraspace/pcdm/images/coll-object-file.png)
+![ORE ordering extension](https://raw.githubusercontent.com/wiki/duraspace/pcdm/images/ore-ordering-extension.png)
+
+# Core Classes
+
+## pcdm:Object
+
+### Subclass of: ore:Aggregation
+
+An Object is an intellectual entity, sometimes called a "work", "digital object", etc. Objects have descriptive metadata, access metadata, may contain files and other Objects as member “components”. Each level of a work is therefore represented by an Object instance, and is capable of standing on its own, being linked to from Collections and other Objects. Member Objects can be ordered using the ORE Proxy class (see Ordering extension below).
+
+| Label | Property | Sub-property of | Range | Usage | Obligation |
+|-------|----------|-----------------|-------|-------|------------|
+| Has Member | pcdm:hasMember | ore:aggregates | pcdm:Object | Links to a related Object. Typically used to link to component parts, such as a book linking to a page. | min 0, max unbounded |
+| Has File | pcdm:hasFile | ldp:contains | pcdm:File | Links to a File contained by this Object. | min 0, max unbounded Any resource may be contained by at most 1 other resource. Other entities linking to a file should generally link to the parent Object instead. |
+| Has Related File | pcdm:hasRelatedFile | ldp:contains | pcdm:File | Links to a File which is related to this Object, but doesn’t directly describe or represent it, such as technical metadata about other files. | min 0, max unbounded |
+| Aggregates | ore:aggregates | dcterms:hasPart | pcdm:Object | Links to an Object that is related to this Object, but not a component part of it. Typically used for documentation, thumbnails, etc. | min 0, max unbounded |
