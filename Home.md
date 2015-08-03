@@ -87,6 +87,10 @@ A File is a sequence of binary data and is described by some accompanying metada
 | Modification Date (dcterms:modified) | rdfs:Literal | The last modification date | 0 or 1 |
 | Label (rdfs:label) | xsd:string |  A human readable label or string that can be used as a simple surrogate for the resource. | min 0, max unbounded |
 
+### External Content
+
+When binary data is served by another application, it may be appropriate to create a File object with no content to model the external content, hold related technical metadata, etc.  Fedora 4's [external content feature](https://wiki.duraspace.org/display/FEDORA4x/External+Content) is one way to implement this link to the external content.
+
 ## Multiple Relationships Between Entities
 
 Both the relationship between Collection and Object and the relationship between Object and File have multiple predicates to express different kinds of relationships.
