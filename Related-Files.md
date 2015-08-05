@@ -24,7 +24,8 @@ The related files are in an LDP DirectContainer with predicates that specify a r
   ldp:contains </object1/relatedFiles/related1> .
 
 </object1/files/file1> a pcdm:File;
-  iana:describedby </object1/files/file1/fcr:metadata>, </object1/relatedFiles/related1> .
+  iana:describedby </object1/files/file1/fcr:metadata>,
+      </object1/relatedFiles/related1> .
 
 </object1/relatedFiles/related1> a pcdm:File;
   iana:describedby </object1/relatedFiles/related1/fcr:metadata>;
@@ -50,7 +51,8 @@ The related files are in an LDP BasicContainer without any predicates specifying
   ldp:contains </object1/relatedFiles/related1> .
 
 </object1/files/file1> a pcdm:File;
-  iana:describedby </object1/files/file1/fcr:metadata>, </object1/relatedFiles/related1> .
+  iana:describedby </object1/files/file1/fcr:metadata>,
+      </object1/relatedFiles/related1> .
 
 </object1/relatedFiles/related1> a pcdm:File;
   iana:describedby </object1/relatedFiles/related1/fcr:metadata>;
