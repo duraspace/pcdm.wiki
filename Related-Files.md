@@ -15,11 +15,13 @@ The related files are in an LDP DirectContainer with predicates that specify a r
 
 </object1/files> a ldp:DirectContainer;
   ldp:hasMemberRelation pcdm:hasFile;
-  ldp:membershipResource </object1> .
+  ldp:membershipResource </object1>;
+  ldp:contains </object1/files/files1> .
 
 </object1/relatedFiles> a ldp:DirectContainer;
   ldp:hasMemberRelation pcdm:hasRelatedFile;
-  ldp:membershipResource </object1> .
+  ldp:membershipResource </object1> 
+  ldp:contains </object1/relatedFiles/related1> .
 
 </object1/files/file1> a pcdm:File;
   iana:describedby </object1/relatedFiles/related1> .
@@ -40,9 +42,11 @@ The related files are in an LDP BasicContainer without any predicates specifying
 
 </object1/files> a ldp:DirectContainer;
   ldp:hasMemberRelation pcdm:hasFile;
-  ldp:membershipResource </object1> .
+  ldp:membershipResource </object1> 
+  ldp:contains </object1/files/file1> .
 
-</object1/relatedFiles> a ldp:BasicContainer .
+</object1/relatedFiles> a ldp:BasicContainer;
+  ldp:contains </object1/relatedFiles/related1> .
 
 </object1/files/file1> a pcdm:File;
   iana:describedby </object1/relatedFiles/related1> .
