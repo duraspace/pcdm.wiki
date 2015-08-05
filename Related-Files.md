@@ -58,3 +58,25 @@ The related files are in an LDP BasicContainer without any predicates specifying
   iana:describedby </object1/relatedFiles/related1/fcr:metadata>;
   iana:describes </object1/files/file1> .
 ```
+
+Alternate LDP Projection: DirectContainer per File
+
+Instead of manually creating the describes relationship, a DirectContainer could also be used to manage the relationship.  This would mean more containers, but fewer interactions:
+
+```
+</object1/files/file1> a pcdm:File;
+  iana:describedby </object1/files/file1/fcr:metadata>,
+      </object1/relatedFiles/related1> ;
+  pcdm:hasRelatedFilesContainer </object1/relatedFiles1/> .
+
+</object1/relatedFiles1> a ldp:DirectContainer ;
+  ldp:membershipResource </object1/files/file1> ; 
+  ldp:hasMemberRelation iana:describedby ;   
+  ldp:contains </object1/relatedFiles1/related1> .
+
+</object1/relatedFiles1/related1> a pcdm:File;
+  iana:describedby </object1/relatedFiles1/related1/fcr:metadata>;
+  iana:describes </object1/files/file1> .
+``` 
+
+The first describedby link for file1 is added by Fedora4 (or other LDP system), and the second is managed by the DirectContainer. It would need the hasRelatedFilesContainer link to discover which DirectContainer was associated with which File, as the container can't be below the File itself.
