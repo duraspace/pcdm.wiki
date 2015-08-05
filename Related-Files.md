@@ -59,7 +59,7 @@ The related files are in an LDP BasicContainer without any predicates specifying
   iana:describes </object1/files/file1> .
 ```
 
-Alternate LDP Projection: DirectContainer per File
+## Alternate LDP Projection: DirectContainer per File
 
 Instead of manually creating the describes relationship, a DirectContainer could also be used to manage the relationship.  This would mean more containers, but fewer interactions:
 
