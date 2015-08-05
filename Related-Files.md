@@ -26,7 +26,7 @@ The related files are in an LDP DirectContainer with predicates that specify a r
   iana:describes </object1/files/file1> .
 ```
 
-## Alternative MOdel: no relationship
+## Alternative Model: no relationship
 ![hasRelatedFile2](https://raw.githubusercontent.com/wiki/duraspace/pcdm/images/hasRelatedFile2.png)
 
 The related files are in an LDP BasicContainer without any predicates specifying a relationship between the parent object and the related files:
