@@ -1,0 +1,5 @@
+- [Rob Sanderson](https://github.com/azaroth42)
+- [Stefano Cossu](https://github.com/scossu)
+- [Esmé Cowles](https://github.com/escowles)
+- [Nick Ruest](https://github.com/ruebot)
+- [Andrew Woods](https://github.com/awoods)
