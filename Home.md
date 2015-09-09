@@ -143,6 +143,7 @@ To improve usability and performance of sorting, an Object with ordered member O
 
 ### Notes
 
+* By default Collections and Objects are unordered, with the presence of the iana:first and iana:last properties indicating a Collection/Object is ordered.
 * Proxies are not pcdm:contained by anything
 * Files cannot be ordered within an Object
 * Related objects cannot be ordered within an Object or Collection
