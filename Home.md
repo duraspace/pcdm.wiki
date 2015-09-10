@@ -202,7 +202,7 @@ The finer points of this model and how to implement it in Fedora 4/LDP are still
 * [Fedora Works in Fedora4 (Google Doc)](https://docs.google.com/document/d/1RI8aX8XQEk-30-Ht-DaPF5nz_VtI1-eqxUuDvF3nhv0/edit#heading=h.df8ei54bvt48)
 * [Fedora Works Examples](https://docs.google.com/spreadsheets/d/1zjADeZtD4cbp1F7ijjtndtwhT3OdqCPPh0x4Jnv9C0k/edit)
 * [Reference Mappings for Comment](https://wiki.duraspace.org/display/FF/PCDM+Mappings+-+Reference+Diagrams+for+Comment)
-* [LDP-PCDM-F4 In Action](https://wiki.duraspace.org/display/FEDORA4x/LDP-PCDM-F4+In+Action) provides a detailed walkthrough of creating PCDM objects and files in Fedora 4 using the LDP protocol.  The walkthrough is also available as a [Github repository] containing the files and shell scripts.
+* [LDP-PCDM-F4 In Action](https://wiki.duraspace.org/display/FEDORA4x/LDP-PCDM-F4+In+Action) provides a detailed walkthrough of creating PCDM objects and files in Fedora 4 using the LDP protocol.  The walkthrough is also available as a [Github repository](https://github.com/awead/ldp-pcdm) containing the files and shell scripts.
 
 ## Prior Work
 
