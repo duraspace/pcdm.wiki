@@ -199,10 +199,9 @@ The [Rights Metadata Recommendation](https://wiki.duraspace.org/display/hydra/Ri
 
 The finer points of this model and how to implement it in Fedora 4/LDP are still under active discussion. Below are the current working documents:
 
-* [Fedora Works in Fedora4 (Google Doc)](https://docs.google.com/document/d/1RI8aX8XQEk-30-Ht-DaPF5nz_VtI1-eqxUuDvF3nhv0/edit#heading=h.df8ei54bvt48)
-* [Fedora Works Examples](https://docs.google.com/spreadsheets/d/1zjADeZtD4cbp1F7ijjtndtwhT3OdqCPPh0x4Jnv9C0k/edit)
-* [Reference Mappings for Comment](https://wiki.duraspace.org/display/FF/PCDM+Mappings+-+Reference+Diagrams+for+Comment)
+* The [Hydra Metadata Working Group](https://wiki.duraspace.org/display/hydra/Hydra+Metadata+Working+Group) has been meeting to discuss technical, descriptive, and rights metadata, in addition to unresolved structural metadata issues.
 * [LDP-PCDM-F4 In Action](https://wiki.duraspace.org/display/FEDORA4x/LDP-PCDM-F4+In+Action) provides a detailed walkthrough of creating PCDM objects and files in Fedora 4 using the LDP protocol.  The walkthrough is also available as a [Github repository](https://github.com/awead/ldp-pcdm) containing the files and shell scripts.
+* [Hydra::PCDM](https://github.com/projecthydra-labs/hydra-pcdm) - Hydra implementation of the PCDM model.
 
 ## Prior Work
 
@@ -212,3 +211,6 @@ This model came out of discussions at HydraConnect 2, which were fleshed out in 
 * [Hydra::Works Shared Modeling](https://wiki.duraspace.org/display/hydra/Hydra%3A%3AWorks+Shared+Modeling)
 * [Hydra:Works @ Code4Lib Notes](https://wiki.duraspace.org/display/hydra/Hydra%3AWorks+@+Code4Lib+Notes)
 * [Hydra::Works Github Repository (see Issues in particular where much of the initial discussions took place)](https://github.com/projecthydra-labs/hydra-works)
+* [Fedora Works in Fedora4 (Google Doc)](https://docs.google.com/document/d/1RI8aX8XQEk-30-Ht-DaPF5nz_VtI1-eqxUuDvF3nhv0/edit#heading=h.df8ei54bvt48)
+* [Fedora Works Examples](https://docs.google.com/spreadsheets/d/1zjADeZtD4cbp1F7ijjtndtwhT3OdqCPPh0x4Jnv9C0k/edit)
+* [Reference Mappings for Comment](https://wiki.duraspace.org/display/FF/PCDM+Mappings+-+Reference+Diagrams+for+Comment)
