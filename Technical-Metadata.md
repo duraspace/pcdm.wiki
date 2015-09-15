@@ -1,3 +1,7 @@
+This is a baseline application profile for technical metadata properties attached to binary objects in a repository.
+
+For specific formats (image, video, web archive) other properties will be useful. In general, we encourage reusing existing vocabularies, particularly those vocabularies that are both actively maintained and those that are already used by this profile.
+
 ## Vocabularies
 
 | Prefix | Namespace |
@@ -25,3 +29,20 @@
 | ebucore:dateModified | Date modified | Date in a standardized format (e.g., W3C DTF profile of ISO 8601) |
 | dc:format | File format | Pronom ID (e.g., "fmt/20") or URI from PCDM [File Format Types Vocab](https://github.com/duraspace/pcdm/blob/master/pcdm-ext/file-format-types.rdf) |
 | sweetjpl:hasByteOrder | Byte order | sweetjpl:ByteOrder instance indicating the file's byte ordering, e.g., sweetjpl:LittleEndian |
+
+## Detailed Technical Metadata Captured as XML
+If you are using a detailed technical metadata, such as FITS output, and you have a NonRdfSource repository Object, the following recommendation conforms to PCDM structure:
+
+The PCDM documentation suggests using a hasRelatedFile property for these types of files
+Use the iana:describes / iana:describedBy properties to link such "related" files to their source files. E.g.: 
+
+```
+<> a pcdm:Object ;
+     pcdm:hasFile </some/source/file> ;
+     pcdm:hasRelatedFile </some/fits/xml/output> .
+
+</some/source/file> a pcdm:File .
+
+</some/fits/xml/output> a pcdm:File ;
+     iana:describes </some/source/file> .
+```
