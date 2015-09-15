@@ -9,7 +9,7 @@ For specific formats (image, video, web archive) other properties will be useful
 | ebucore | http://www.ebu.ch/metadata/ontologies/ebucore/ebucore# |
 | rdfs | http://www.w3.org/2000/01/rdf-schema# |
 | premis | http://www.loc.gov/premis/rdf/v1# |
-| premishash | http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/ |
+| prehash | http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions/ |
 | rdf | http://www.w3.org/1999/02/22-rdf-syntax-ns# |
 | pronom | http://reference.data.gov.uk/technical-registry/ |
 | sweetjpl | http://sweet.jpl.nasa.gov/2.2/reprDataFormat.owl# |
@@ -23,7 +23,7 @@ For specific formats (image, video, web archive) other properties will be useful
 | rdfs:label | Descriptive label | Recommended: User-provided label, e.g. "Unmodified original" |
 | ebucore:dateCreated | Date created | Recommended: Date in a standardized format (e.g., W3C DTF profile of ISO 8601) |
 | premis:hasMessageDigest | File Hash | Recommended: SHA-1 checksum of the file content |
-| premishash:md5, etc. | MD5 checksum of the file content | See the [PREMIS crypographic hash functions](http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions.html) for recording other types of checksums. |
+| prehash:md5, etc. | MD5 checksum of the file content | See the [PREMIS cryptographic hash functions](http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions.html) for recording other types of checksums. |
 | rdf:type | File use | Recommended: URI from PCDM [File Use Vocab](https://github.com/duraspace/pcdm/blob/master/pcdm-ext/use.rdf) indicating the relationship of the file to the containing object |
 | ebucore:hasMimeType | MIME type | Recommended: e.g., "application/pdf" |
 | ebucore:dateModified | Date modified | Date in a standardized format (e.g., W3C DTF profile of ISO 8601) |
