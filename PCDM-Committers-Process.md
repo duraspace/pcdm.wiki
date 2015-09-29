@@ -67,13 +67,13 @@ This section describes the process for handling the voting of a new committer.
 
 Summary:
 
-1. Call a vote ([templates/committerVote.txt](https://gist.github.com/ruebot/7a360c8c22ec0d7f75ac))
-2. Close a vote ([templates/closeCommitterVote.txt](https://gist.github.com/ruebot/5193094fedbfc38ed873))
-3. Invite the new committer ([templates/committerInvite.txt](https://gist.github.com/ruebot/4644cad37e3fecaeffda)), if no CLA is on file ([templates/committerInviteCLA.txt](https://gist.github.com/ruebot/0b677f0ee4326a857748))
+1. Call a vote ([templates/committerVote.txt](https://gist.github.com/ruebot/fe176011a0afeac49f6e))
+2. Close a vote ([templates/closeCommitterVote.txt](https://gist.github.com/ruebot/2ac5487bb72ace366620))
+3. Invite the new committer ([templates/committerInvite.txt](https://gist.github.com/ruebot/c251607ae0ac80202fd6))
 
 If they accept, then do:
 
 1. Add to Committer team of GitHub PCDM organization
 2. Add to pcdm-committers google-group
 3. Add to committers wiki page: PCDM Committers 
-4. Announce the new committer ([template/committerAnnounce.txt](https://gist.github.com/ruebot/ce97f18d7a7711564a1e))
+4. Announce the new committer ([template/committerAnnounce.txt](https://gist.github.com/ruebot/dd291406aa4d5e462878))
