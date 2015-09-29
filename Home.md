@@ -72,7 +72,7 @@ An Administrative Set is a grouping of resources that an administrative unit is 
 
 | Property | Range | Usage | Obligation |
 |----------|-------|-------|------------|
-| Contains (ldp:contains) | Links to Collections and Objects contained by this AdministrativeSet. Contains is a transitive relationship. | Any resource may be contained by at most 1 other resource. |
+| Contains (ldp:contains) | Links to Collections and Objects contained by this AdministrativeSet. | Any resource may be contained by at most 1 other resource. |
 
 ### pcdm:File
 
