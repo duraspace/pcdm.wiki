@@ -1,5 +1,6 @@
-- [Rob Sanderson](https://github.com/azaroth42)
 - [Stefano Cossu](https://github.com/scossu)
 - [Esmé Cowles](https://github.com/escowles)
+- [Rob Sanderson](https://github.com/azaroth42)
+- [Jon Stroop](https://github.com/jpstroop)
 - [Nick Ruest](https://github.com/ruebot)
 - [Andrew Woods](https://github.com/awoods)
