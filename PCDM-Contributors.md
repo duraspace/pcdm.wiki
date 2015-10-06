@@ -36,7 +36,7 @@ PCDM has a broad community of supporters who have contributed to PCDM through us
 1. [Matt LaChance](https://github.com/daaang)
 1. [Daniel Lamb](https://github.com/daniel-dgi)
 1. [Kate Lynch](https://github.com/kat3drx)
-1. [Ray Lubinksy](https://github.com/RayLubinsky)
+1. [Ray Lubinsky](https://github.com/RayLubinsky)
 1. [Mark Matienzo](https://github.com/anarchivist/)
 1. [Ronan McHugh](https://github.com/ronan-mch)
 1. [Drew Myers](https://github.com/afred)
