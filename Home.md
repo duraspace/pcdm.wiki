@@ -50,7 +50,6 @@ An Object is an intellectual entity, sometimes called a "work", "digital object"
 |----------|-------|-------|------------|
 | Has Member (pcdm:hasMember < ore:aggregates | pcdm:Object | Links to a related Object. Typically used to link to component parts, such as a book linking to a page. | min 0, max unbounded |
 | Has File (pcdm:hasFile < ore:aggregates | pcdm:File | Links to a File contained by this Object. | min 0, max unbounded Any resource may be contained by at most 1 other resource. Other entities linking to a file should generally link to the parent Object instead. |
-| Has Related File (pcdm:hasRelatedFile < ore:aggregates  | pcdm:File | Links to a File which is related to this Object, but doesn’t directly describe or represent it, such as technical metadata about other files. | min 0, max unbounded |
 | Aggregates (ore:aggregates < dcterms:hasPart | pcdm:Object | Links to an Object that is related to this Object, but not a component part of it. Typically used for documentation, thumbnails, etc. | min 0, max unbounded |
 
 ### pcdm:Collection
@@ -91,19 +90,12 @@ A File is a sequence of binary data and is described by some accompanying metada
 
 When binary data is served by another application, it may be appropriate to create a File object with no content to model the external content, hold related technical metadata, etc.  Fedora 4's [external content feature](https://wiki.duraspace.org/display/FEDORA4x/External+Content) is one way to implement this link to the external content.
 
-## Multiple Relationships Between Entities
+### Membership vs. Aggregation
 
-Both the relationship between Collection and Object and the relationship between Object and File have multiple predicates to express different kinds of relationships.
-
-Membership vs. Aggregation:
+Membership and aggregation express different relationships between Collections and Objects:
 
 * `pcdm:hasMember` indicates that a resource is a constituent part of the parent resource, such as a page within a book, or a song within an album. This is the typical relationship between these entities.
 * `ore:aggregates` indicates a different kind of relationship, typically around documenting the parent entity. For example, the cover image within the book or album.
-
-Contained Files vs. Related Files expresses a similar distinction:
-
-* `pcdm:hasFile` indicates that a File is a representation of the Object that contains it, such as a TIFF image representing a painting, or a MP3 file representing a song.
-* `pcdm:hasRelatedFile` indicates a different kind of relationship, typically documenting the parent entity or one of the other Files. For example, technical metadata about the TIFF image in XML format.
 
 ## Ordering Extension
 
