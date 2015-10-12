@@ -31,6 +31,10 @@ The following is an alphabetized list of the current PCDM committers:
 |------------------|-----------------------------------|
 | Stefano Cossu    | Art Institute of Chicago          |
 | Esmé Cowles      | Princeton University              |
+| Karen Estlund    | Penn State University             |
+| Tom Johnson      | DPLA                              |
+| Danny Lamb       | discoverygarden inc.              |
+| Lynette Rayle    | Cornell University                |
 | Nick Ruest       | York University                   |
 | Rob Sanderson    | Stanford University               |
 | Jon Stroop       | Princeton University              |
