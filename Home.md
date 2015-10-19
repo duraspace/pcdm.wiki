@@ -61,7 +61,7 @@ A Collection is a group of resources. Collections have descriptive metadata, acc
 | Property | Range | Usage | Obligation |
 |----------|-------|-------|------------|
 |Aggregates (ore:aggregates < dcterms:hasPart) | pcdm:Object | Links to an Object that is related to the collection, but not a member of it. Typically used for documentation, thumbnails, etc. | min 0, max unbounded |
-| Has Member (pcdm:hasMember < ore:aggregates) | pcdm:Collection ∪ pcdm:Object | Links to an Object that is a member of this Collection, or a child Collection. | min 0, max unbounded |
+| Has Member (pcdm:hasMember < ore:aggregates) | pcdm:Collection ∪ pcdm:Object | Links to an Object that is a member of this Collection, or a child Collection.  Note on transitivity: hasMember is not defined as transitive, but applications may treat it as transitive as local needs dictate. | min 0, max unbounded |
 
 ### pcdm:AdministrativeSet
 
