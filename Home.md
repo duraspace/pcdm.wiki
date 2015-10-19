@@ -48,7 +48,7 @@ An Object is an intellectual entity, sometimes called a "work", "digital object"
 
 | Property | Range | Usage | Obligation |
 |----------|-------|-------|------------|
-| Has Member (pcdm:hasMember < ore:aggregates | pcdm:Object | Links to a related Object. Typically used to link to component parts, such as a book linking to a page. | min 0, max unbounded |
+| Has Member (pcdm:hasMember < ore:aggregates | pcdm:Object | Links to a related Object. Typically used to link to component parts, such as a book linking to a page.  Note on transitivity: hasMember is not defined as transitive, but applications may treat it as transitive as local needs dictate. | min 0, max unbounded |
 | Has File (pcdm:hasFile < ore:aggregates | pcdm:File | Links to a File contained by this Object. | min 0, max unbounded Any resource may be contained by at most 1 other resource. Other entities linking to a file should generally link to the parent Object instead. |
 | Aggregates (ore:aggregates < dcterms:hasPart | pcdm:Object | Links to an Object that is related to this Object, but not a component part of it. Typically used for documentation, thumbnails, etc. | min 0, max unbounded |
 
