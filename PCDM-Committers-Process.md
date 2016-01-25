@@ -1,5 +1,3 @@
-# PCDM Committers
-
 The Portland Common Data Model (PCDM) is open source and released under an Apache 2.0 license. The ontology, software and associated documentation is developed collectively by a community of contributors and committers. All interested community members are encouraged to contribute to the project. Contributors who demonstrate sustained engagement with the project through quality participation in meetings, mailing lists, documentation and code updates can be nominated by existing committers to also become a committers. It should be emphasized that committers need not be limited to software developers. Community members with skills in documentation and testing, for example, can also be committers.
 
 ## Rights
@@ -9,8 +7,12 @@ Committers share the following rights:
 * Write access to the codebase
 * Nomination privileges of new committers
 * Release management privileges
-* Binding votes on procedural, code modification, and release issues
 * Access to the private committers mailing list
+* Binding votes on procedural, code modification, and release issues
+
+## Voting
+
+Votes on code should be held by posting comments to the relevant Github pull request or issue.  To pass, a vote needs a :+1:/+1 from a majority of committers, with no :-1:/-1's.
 
 ## Responsibilities
 
