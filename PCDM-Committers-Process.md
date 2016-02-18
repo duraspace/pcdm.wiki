@@ -12,7 +12,7 @@ Committers share the following rights:
 
 ## Voting
 
-Votes on code should be held by posting comments to the relevant Github pull request or issue.  To pass, a vote needs a :+1:/+1 from a majority of committers, with no :-1:/-1's.
+Votes on code should be held by posting comments to the relevant Github pull request or issue.  To pass, a vote needs a :+1:/+1 from three or more committers (excluding the author of the pull request), with no :-1:/-1's.
 
 ## Responsibilities
 
