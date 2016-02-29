@@ -12,7 +12,7 @@ Committers share the following rights:
 
 ## Voting
 
-Votes on code should be held by posting comments to the relevant Github pull request or issue.  To pass, a vote needs a :+1:/+1 from three or more committers (excluding the author of the pull request), with no :-1:/-1's.
+In order to ensure that there is consensus when making a change to content maintained by the PCDM community, a successful poll of the committers is required.  Votes on requested changes are submitted by posting comments to the relevant Github pull request or issue. To be successful, a poll needs :+1:/+1 votes from three or more committers (excluding the author of the pull request), with no :-1:/-1 votes within 7 days of the most recent commit or substantial edit to the requested change.
 
 ## Responsibilities
 
