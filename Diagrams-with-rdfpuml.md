@@ -5,4 +5,6 @@ I got a tool **rdfpuml** that makes diagrams from **actual turtle** using [Plant
 
 ![PCDM_Multi_Page_Text.png](https://cloud.githubusercontent.com/assets/536250/13745307/fdccc300-e9f5-11e5-8a94-5c79acbf60bb.png)
 
+[full size](https://cloud.githubusercontent.com/assets/536250/13745307/fdccc300-e9f5-11e5-8a94-5c79acbf60bb.png)
+
 If you're interested, drop me a note on github/gist (VladimirAlexiev) or skype:valexiev1.
