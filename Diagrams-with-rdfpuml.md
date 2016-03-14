@@ -1,0 +1,2 @@
+I got a tool **rdfpuml** that makes diagrams from **actual turtle** using [PlantUML](http://plantuml.com). Eg I took the [Multi_Page_TextWork](https://wiki.duraspace.org/display/FF/PCDM+Examples#PCDMExamples-Multi-PageText(Multi_Page_TextWork)) example:
+- fixed it up (rationalized URLs, added prefixes): 
