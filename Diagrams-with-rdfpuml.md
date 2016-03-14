@@ -9,4 +9,12 @@ I can also add a colored circle. Currently puml supports only one per node, but 
 
 ![pcdm_multi_page_text-circles](https://cloud.githubusercontent.com/assets/536250/13745833/dc3b4650-e9f8-11e5-8ca4-0fa9e3a109e4.png)
 
-The benefits of generating from actual Turtle is that you ensure consistency between what you state and what you show. I'm using this to make mappings of museum data to CIDOC CRM. If you're interested, drop me a note on github/gist (VladimirAlexiev) or skype:valexiev1.
+The benefits of generating from actual Turtle is that you ensure consistency between what you state and what you show. I'm using this to make:
+- Mappings of museum data (Getty CONA) to CIDOC CRM: https://twitter.com/valexiev1/status/703130090201153536 and https://twitter.com/valexiev1/status/641251950605041664
+- Holocaust Research into Jewish social networks for EHRI: https://twitter.com/valexiev1/status/676861087409643520
+- NLP2RDF (NIF) representations for FP7 Multisensor: http://vladimiralexiev.github.io/Multisensor
+- FrameNet to NIF: http://vladimiralexiev.github.io/Multisensor/FrameNet ([paper](http://vladimiralexiev.github.io/Multisensor/FrameNet/paper.pdf) accepted to LDL 2016)
+
+But what I'd really love is for someone to hack this to visualise RDF Shapes. Perl monks wanted!
+
+If you're interested, drop me a note on github/gist (VladimirAlexiev) or skype:valexiev1.
