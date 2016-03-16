@@ -41,6 +41,7 @@ PCDM has a broad community of supporters who have contributed to PCDM through us
 1. [Ronan McHugh](https://github.com/ronan-mch)
 1. [Drew Myers](https://github.com/afred)
 1. [Linda Newman](https://github.com/newmanld)
+1. [Trey Pendragon](https://github.com/tpendragon)
 1. [Diego Pino](https://github.com/DiegoPino)
 1. Matthew Phillips
 1. [Brendan Quinn](https://github.com/bmquinn)
@@ -55,7 +56,6 @@ PCDM has a broad community of supporters who have contributed to PCDM through us
 1. [Justin Simpson](https://github.com/jhsimpson)
 1. [Adam Soroka](https://github.com/ajs6f)
 1. [Jon Stroop](https://github.com/jpstroop)
-1. [Trey Terrell](https://github.com/terrellt)
 1. [James Van Mil](https://github.com/jamesvanmil)
 1. [Steve Van Tuyl](https://github.com/vantuyls)
 1. [Simeon Warner](https://github.com/zimeon)
