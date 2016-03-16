@@ -6,7 +6,7 @@ PCDM has a broad community of supporters who have contributed to PCDM through us
 1. [Chris Beer](https://github.com/cbeer)
 1. Tom Burton-West
 1. [Mark Bussey](https://github.com/mark-dce)
-1. [Chris Colvar](https://github.com/cjcolvar)
+1. [Chris Colvard](https://github.com/cjcolvar)
 1. [blimey74](https://github.com/blimey74)
 1. [David Chandek-Stark](https://github.com/dchandekstark)
 1. [Carolyn Cole](https://github.com/cam156)
