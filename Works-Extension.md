@@ -1,5 +1,3 @@
-See [PR #43](https://github.com/duraspace/pcdm/pull/43)
-
 The Hydra implementation of PCDM added a few subclasses of PCDM Object to refine the relationships between a work and its constituent parts:
 
 * **Work**: A work or intellectual entity, such as a book, film, dissertation, etc. Works have member FileSets representing their physical structure (e.g., pages in a book), and related TopRanges representing their logical structure or structures (e.g., sections and chapters in a book).
