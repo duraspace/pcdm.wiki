@@ -19,7 +19,8 @@ Properties:
      or a child Collection.  Note on transitivity: hasMember is not defined as transitive, but
      applications may treat it as transitive as local needs dictate.
    * **`pcdm:hasRelatedObject < ore:aggregates`**: Links to an Object that is related to the
-     collection, but not a member of it. Typically used for documentation, thumbnails, etc.
+     collection, but not a member of it. Typically used for documentation, thumbnails, etc. Can
+     also be used to link to AlternateOrder to encode multiple orders.
 
 ## `pcdm:Object < ore:Aggregation`
 
@@ -46,7 +47,9 @@ Properties:
      that represents this Object.  Note on transitivity: hasMember is not defined as transitive,
      but applications may treat it as transitive as local needs dictate.	
    * **`pcdm:hasRelatedObject < ore:aggregates`**: Links to an Object that is related to this
-     Object, but not a component part of it. Typically used for documentation, thumbnails, etc.
+     Object, but not a component part of it. Typically used for documentation, thumbnails, etc. Can
+     also be used to link to AlternateOrder to encode multiple orders, and TopRange to encode
+     logical structure.
 
 ## Files and FileSets
 
