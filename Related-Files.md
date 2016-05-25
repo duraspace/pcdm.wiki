@@ -8,7 +8,7 @@ An alternative would be to omit the relationship.  This has been discussed previ
 The related files are in an LDP DirectContainer with predicates that specify a relationship between the parent object and the related files:
 
 ```
-</object1> a pcdm:File;
+</object1> a pcdm:Object;
   ldp:contains </object1/files>, </object1/relatedFiles>;
   pcdm:hasFile </object1/files/file1>;
   pcdm:hasRelatedFile </object1/relatedFiles/related1> .
@@ -38,7 +38,7 @@ The related files are in an LDP DirectContainer with predicates that specify a r
 The related files are in an LDP BasicContainer without any predicates specifying a relationship between the parent object and the related files:
 
 ```
-</object1> a pcdm:File;
+</object1> a pcdm:Object;
   ldp:contains </object1/files>, </object1/relatedFiles>;
   pcdm:hasFile </object1/files/file1> .
 
@@ -64,7 +64,7 @@ The related files are in an LDP BasicContainer without any predicates specifying
 Instead of manually creating the describes relationship, a DirectContainer could also be used to manage the relationship.  This would mean more containers, but fewer interactions:
 
 ```
-</object1/files/file1> a pcdm:File;
+</object1/files/file1> a pcdm:Object;
   iana:describedby </object1/files/file1/fcr:metadata>,
       </object1/relatedFiles/related1> ;
   pcdm:hasRelatedFilesContainer </object1/relatedFiles1/> .
