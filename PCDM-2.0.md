@@ -1,3 +1,18 @@
+## Properties
+
+   * **`pcdm:hasMember < ore:aggregates`**: Links to a subsidiary Object or Collection. Typically
+     used to link to component parts, such as a book linking to a page.  Note on transitivity:
+     hasMember is not defined as transitive, but applications may treat it as transitive as local
+     needs dictate.
+   * **`pcdm:hasRelatedObject < ore:aggregates`**: Links to a related Object that is not a
+     component part, such as an object representing a donor agreement or policies that govern the
+     resource.  Can also be used to link to AlternateOrder to encode multiple orders, and TopRange
+     to encode logical structure.
+   * **`pcdm:hasFileSet < ore:aggregates`**: Links to a FileSet that represents an Object or
+     Collection.
+   * **`pcdm:hasFile < ore:aggregates`**: Links to a File contained by a FileSet.
+
+
 ## `pcdm:Collection < ore:Aggregation`
 
 A Collection is a group of resources, such as:
@@ -12,15 +27,6 @@ A Collection is a group of resources, such as:
 Collections have descriptive metadata, access metadata, and may link to Objects and/or Collections.
 By default, member Objects and Collections are an unordered set, but can be ordered using the ORE
 Proxy class.
-
-Properties:
-
-   * **`pcdm:hasMember < ore:aggregates`**: Links to an Object that is a member of this Collection,
-     or a child Collection.  Note on transitivity: hasMember is not defined as transitive, but
-     applications may treat it as transitive as local needs dictate.
-   * **`pcdm:hasRelatedObject < ore:aggregates`**: Links to an Object that is related to the
-     collection, but not a member of it. Typically used for documentation, thumbnails, etc. Can
-     also be used to link to AlternateOrder to encode multiple orders.
 
 ## `pcdm:Object < ore:Aggregation`
 
@@ -40,16 +46,6 @@ linked to from Collections and other Objects.
 Objects have descriptive metadata, access metadata, and may link to member or related Objects.
 By default, member Objects are an unordered set, but can be ordered using the ORE Proxy class.
 
-Properties:
-
-   * **`pcdm:hasMember < ore:aggregates`**: Links to an Object that is a member of this Object.
-     Typically used to link to component parts, such as a book linking to a page, or to a FileSet
-     that represents this Object.  Note on transitivity: hasMember is not defined as transitive,
-     but applications may treat it as transitive as local needs dictate.	
-   * **`pcdm:hasRelatedObject < ore:aggregates`**: Links to an Object that is related to this
-     Object, but not a component part of it. Typically used for documentation, thumbnails, etc. Can
-     also be used to link to AlternateOrder to encode multiple orders, and TopRange to encode
-     logical structure.
 
 ## Files and FileSets
 
@@ -63,13 +59,9 @@ digitization process, provenance, etc. Files MUST be contained by exactly one Fi
 ### `pcdm:FileSet < pcdm:Object`
 
 FileSets encapsulate groups of related Files, typically a single master file and the derivatives.
-A FileSet should be a complete representation of the Object its a member of, so a FileSet including
-a PDF would be attached directly to the book Object, but a FileSet including a TIFF of a page would
-be attached to the Object representing that page.
-
-Properties:
-
-   * **`pcdm:hasFile < ore:aggregates`**: Links to a File contained by this FileSet.
+A FileSet should represent the Object it is a member of, so a FileSet including a PDF would be 
+attached directly to the book Object, but a FileSet including a TIFF of a page would be attached
+to the Object representing that page.
 
 In many cases, an Object will be represented by a single FileSet that contains the best quality file
 and its derivatives (e.g., a TIFF scan of a page, a JPEG thumbnail derived from the TIFF, and OCR
@@ -80,6 +72,7 @@ where there are multiple original files, such as:
      comparison.
    * An item with more than one independent digital representation, such as a postcard with both a
      TIFF scan and a TEI transcription.
+
 
 ## Ordering
 
@@ -114,6 +107,7 @@ parent's members, and otherwise has all of the features of ordering (some member
 omitted from the order, members may appear more than once in the order, etc.). When there are
 multiple orders and none is considered the primary or default order, all of the orders can be
 encoded as AlternateOrders.
+
 
 ## Logical Structure
 
