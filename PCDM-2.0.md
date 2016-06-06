@@ -56,7 +56,7 @@ The metadata typically includes at least basic technical metadata (size, content
 modification date, etc.), but can also include properties related to preservation,
 digitization process, provenance, etc. Files MUST be contained by exactly one FileSet.
 
-### `pcdm:FileSet < pcdm:Object`
+### `pcdm:FileSet < ore:Aggregation`
 
 FileSets encapsulate groups of related Files, typically a single master file and the derivatives.
 A FileSet should represent the Object it is a member of, so a FileSet including a PDF would be 
