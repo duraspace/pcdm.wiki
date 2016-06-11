@@ -50,7 +50,7 @@ An Object is an intellectual entity, sometimes called a "work", "digital object"
 |----------|-------|-------|------------|
 | Has Member (pcdm:hasMember < ore:aggregates | pcdm:Object | Links to a related Object. Typically used to link to component parts, such as a book linking to a page.  Note on transitivity: hasMember is not defined as transitive, but applications may treat it as transitive as local needs dictate. | min 0, max unbounded |
 | Has File (pcdm:hasFile < ore:aggregates | pcdm:File | Links to a File contained by this Object. | min 0, max unbounded Any resource may be contained by at most 1 other resource. Other entities linking to a file should generally link to the parent Object instead. |
-| Aggregates (ore:aggregates < dcterms:hasPart | pcdm:Object | Links to an Object that is related to this Object, but not a component part of it. Typically used for documentation, thumbnails, etc. | min 0, max unbounded |
+| Has Related Object (pcdm:hasRelatedObject < ore:aggregates | pcdm:Object | Links to an Object that is related to this Object, but not a component part of it. Typically used for documentation, thumbnails, etc. | min 0, max unbounded |
 
 ### pcdm:Collection
 
@@ -60,7 +60,7 @@ A Collection is a group of resources. Collections have descriptive metadata, acc
 
 | Property | Range | Usage | Obligation |
 |----------|-------|-------|------------|
-|Aggregates (ore:aggregates < dcterms:hasPart) | pcdm:Object | Links to an Object that is related to the collection, but not a member of it. Typically used for documentation, thumbnails, etc. | min 0, max unbounded |
+| Has Related Object (pcdm:hasRelatedObject < ore:aggregates) | pcdm:Object | Links to an Object that is related to the collection, but not a member of it. Typically used for documentation, thumbnails, etc. | min 0, max unbounded |
 | Has Member (pcdm:hasMember < ore:aggregates) | pcdm:Collection ∪ pcdm:Object | Links to an Object that is a member of this Collection, or a child Collection.  Note on transitivity: hasMember is not defined as transitive, but applications may treat it as transitive as local needs dictate. | min 0, max unbounded |
 
 ### pcdm:AdministrativeSet
@@ -95,7 +95,7 @@ When binary data is served by another application, it may be appropriate to crea
 Membership and aggregation express different relationships between Collections and Objects:
 
 * `pcdm:hasMember` indicates that a resource is a constituent part of the parent resource, such as a page within a book, or a song within an album. This is the typical relationship between these entities.
-* `ore:aggregates` indicates a different kind of relationship, typically around documenting the parent entity. For example, the cover image within the book or album.
+* `pcdm:hasRelatedObject` indicates a different kind of relationship, typically around documenting the parent entity. For example, the cover image within the book or album.
 
 ## Ordering Extension
 
