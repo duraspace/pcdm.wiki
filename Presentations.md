@@ -4,3 +4,4 @@
 * 2015-11: [Fedora Camp, @Duke University](https://docs.google.com/presentation/d/1zkq0Z2TrtK5kYTdsIxIxdOADXaHyGmNog647Dad7VJc/edit#slide=id.ge1ed81db4_0_0)
 * 2015-09: [HydraConnect @Minneapolis](http://www.slideshare.net/jpstroop/a-more-worthwhile-sufia-now-with-pcdm)
 * 2015-06: [Open Repositories @Indianapolis](https://docs.google.com/presentation/d/1oqA7hUcJUq_7nLPIDzXam22nSas2IYl1UToFMBlrVF8/edit#slide=id.p4)
+* 2016-06 [Open Repositories @Dublin](https://docs.google.com/presentation/d/1V7YqpMLi_apKZBkr3gzNw03GV8YPG-N-bkfxDAQR-F4/edit)
