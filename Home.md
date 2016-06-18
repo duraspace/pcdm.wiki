@@ -101,7 +101,7 @@ Membership and aggregation express different relationships between Collections a
 
 This optional class (and additional properties on Collection and Object) serve as an extension to the core classes to support ordering the members of a Object or Collection. Members do not have to have an ordering proxy node (i.e., some members may be ordered while others are unordered), and members may have more than one ordering proxy node, allowing them to appear in multiple positions in the list.
 
-![Ordering Extension](https://raw.githubusercontent.com/wiki/duraspace/pcdm/images/ore-ordering.png)
+<!-- ![Ordering Extension](https://raw.githubusercontent.com/wiki/duraspace/pcdm/images/ore-ordering.png) -->
 
 ### ore:Proxy
 
