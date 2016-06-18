@@ -112,7 +112,7 @@ A Proxy indicates a Resource in the context of a Collection (see: http://www.ope
 | Proxy For (ore:proxyFor) | rdf:Resource | Links to the resource being ordered. | min 1, max 1 |
 | Proxy In (ore:proxyIn) | ore:Aggregation | Links to the aggregation the resource is being ordered in. | min 1, max 1 |
 | Next (iana:next) | ore:Proxy | Links to the resource after the current resource (omit for the last resource). | min 0, max 1 |
-| Previous (iana:previous) | ore:Proxy | Links to the resource before the current resource (omit for the first resource). | min 0, max 1 |
+| Prev (iana:prev) | ore:Proxy | Links to the resource before the current resource (omit for the first resource). | min 0, max 1 |
 
 ### pcdm:Collection (extension)
 
