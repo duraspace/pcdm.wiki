@@ -58,8 +58,8 @@ digitization process, provenance, etc. Files MUST be contained by exactly one Fi
 
 ### `pcdm:FileSet < ore:Aggregation`
 
-FileSets encapsulate groups of related Files, typically a single master file and the derivatives.
-A FileSet should represent the Object it is a member of, so a FileSet including a PDF would be 
+FileSets encapsulate groups of related Files, typically [_weasel word, can't we be clearer?_] a single master file and the derivatives.
+A FileSet should [_must?_] represent the Object it is a member of, so a FileSet including a PDF would be 
 attached directly to the book Object, but a FileSet including a TIFF of a page would be attached
 to the Object representing that page.
 
