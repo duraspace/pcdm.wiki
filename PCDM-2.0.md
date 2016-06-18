@@ -92,7 +92,7 @@ Proxy Properties:
    * **`ore:proxyFor`**: Links to the resource being ordered.
    * **`ore:proxyIn`**: Links to the aggregation the resource is being ordered in.
    * **`iana:next`**: Links to the resource after the current resource (omit for the last resource).
-   * **`iana:previous`**: Links to the resource before the current resource (omit for the first
+   * **`iana:prev`**: Links to the resource before the current resource (omit for the first
      resource).
 
 Collection/Object Properties:
