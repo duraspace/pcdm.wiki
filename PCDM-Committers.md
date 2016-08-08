@@ -2,7 +2,7 @@
 - [Esmé Cowles](https://github.com/escowles)
 - [Karen Estlund](https://github.com/kestlund)
 - [Tom Johnson](https://github.com/no-reply)
-- [Danny Lamb](https://github.com/daniel-dgi/)
+- [Danny Lamb](https://github.com/dannylamb/)
 - [Lynette Rayle](https://github.com/elrayle)
 - [Nick Ruest](https://github.com/ruebot)
 - [Rob Sanderson](https://github.com/azaroth42)
