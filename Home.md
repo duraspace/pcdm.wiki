@@ -63,16 +63,6 @@ A Collection is a group of resources. Collections have descriptive metadata, acc
 | Has Related Object (pcdm:hasRelatedObject < ore:aggregates) | pcdm:Object | Links to an Object that is related to the collection, but not a member of it. Typically used for documentation, thumbnails, etc. | min 0, max unbounded |
 | Has Member (pcdm:hasMember < ore:aggregates) | pcdm:Collection ∪ pcdm:Object | Links to an Object that is a member of this Collection, or a child Collection.  Note on transitivity: hasMember is not defined as transitive, but applications may treat it as transitive as local needs dictate. | min 0, max unbounded |
 
-### pcdm:AdministrativeSet
-
-##### Subclass of: ldp:Container
-
-An Administrative Set is a grouping of resources that an administrative unit is ultimately responsible for managing. The set itself helps to manage the items within it. An Object or Collection may be contained by only one AdministrativeSet.
-
-| Property | Range | Usage | Obligation |
-|----------|-------|-------|------------|
-| Contains (ldp:contains) | Links to Collections and Objects contained by this AdministrativeSet. | Any resource may be contained by at most 1 other resource. |
-
 ### pcdm:File
 
 A File is a sequence of binary data and is described by some accompanying metadata. The metadata typically includes at least basic technical metadata (size, content type, modification date, etc.), but can also include properties related to preservation, digitization process, provenance, etc. Files MUST be contained by exactly one Object.
@@ -139,7 +129,6 @@ To improve usability and performance of sorting, an Object with ordered member O
 * Proxies are not pcdm:contained by anything
 * Files cannot be ordered within an Object
 * Related objects cannot be ordered within an Object or Collection
-* Administrative Sets must not contain Administrative Sets (question)
 * It is possible to have a File associated with a Proxy, for example to model a collection specific thumbnail, however support for this is not required by the application profile. (question)
 
 ## WebACL
