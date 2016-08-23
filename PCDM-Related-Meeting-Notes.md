@@ -1,4 +1,4 @@
-This is a space for notes from meetings where PCDM discussions occurred that should be shared back with the PCDM community and maintainers. If the meeting was a PCDM workshop or presentation that doesn't propose, discuss, or request changes to PCDM (or related extensions), then please put those links on the [Presentations page](Presentations.md). 
+This is a space for notes from meetings where PCDM discussions occurred that should be shared back with the PCDM community and maintainers. If the meeting was a PCDM workshop or presentation that doesn't propose, discuss, or request changes to PCDM (or related extensions), then please put those links on the [Presentations page](Presentations). 
 
 Please use this page to link to when sharing back the results of these community discussions, so everyone can catch up on the previous discussions and be on the same page moving forward.
 
