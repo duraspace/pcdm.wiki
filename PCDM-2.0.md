@@ -54,7 +54,8 @@ By default, member Objects are an unordered set, but can be ordered using the OR
 A File is a sequence of binary data and is described by some accompanying metadata.
 The metadata typically includes at least basic technical metadata (size, content type,
 modification date, etc.), but can also include properties related to preservation,
-digitization process, provenance, etc. Files MUST be contained by exactly one FileSet.
+digitization process, provenance, etc. The cardinality of pcdm:hasFile is one-to-many:
+an Object can have many Files, but a File can be linked to from only a single Object.
 
 ### `pcdm:FileSet < ore:Aggregation`
 
@@ -127,3 +128,6 @@ chapters within a book, scenes in a film, etc.
 
 A Range is a section of a Work, corresponding to a IIIF Range.  Has member FileSets representing the
 physical parts of the Work are part of the section (e.g., which pages are in a chapter).
+
+## Relationship to [Linked Data Platform](https://www.w3.org/TR/ldp/) (LDP)
+Many users of PCDM also use LDP servers (such as [Fedora](http://fedora.info/)). While LDP can be used in an implementation of PCDM, it is not required. It can be used to manage the predicates that are required for PCDM.
