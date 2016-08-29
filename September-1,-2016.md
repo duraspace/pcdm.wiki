@@ -15,6 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Nick Ruest
 - Christina Harlow :star: 
 - Joshua Westgard
+- Simone Sacchi
 
 ## Agenda
 
