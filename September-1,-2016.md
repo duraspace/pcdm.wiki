@@ -16,6 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Christina Harlow :star: 
 - Joshua Westgard
 - Simone Sacchi
+- Kevin Ford
 
 ## Agenda
 
