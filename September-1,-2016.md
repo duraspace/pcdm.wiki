@@ -18,6 +18,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Simone Sacchi
 - Kevin Ford
 - Andrew Woods
+- David Wilcox
 
 ## Agenda
 
