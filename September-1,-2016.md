@@ -20,6 +20,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Andrew Woods
 - David Wilcox
 - Trey Pendragon
+- Mark Matienzo
 
 ## Agenda
 
