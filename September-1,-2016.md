@@ -17,18 +17,23 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Joshua Westgard
 - Simone Sacchi
 - Kevin Ford
+- Andrew Woods
 
 ## Agenda
 
 1. Introductions
 2. Repeating calls
-3. PCDM 2.0
+  - Cleaning out [issues](https://github.com/duraspace/pcdm/issues)
+  - Deciding on releases
+3. PCDM 2.0 -- \<context=interoperability>
   - [Add a FileSet class](https://github.com/duraspace/pcdm/issues/59)
   - [Remove the Work class from the Works extension](https://github.com/duraspace/pcdm/issues/62)
   - [Stick with RDFS or switch to OWL](https://github.com/duraspace/pcdm/issues/61)
   - [Add AlternateOrder, TopRange and Range classes](https://github.com/duraspace/pcdm/issues/60)
   - [Replace pcdm:hasMember with ore:aggregates?](https://github.com/duraspace/pcdm/issues/63)
   - [The ontology should express inverseOf for its relationships](https://github.com/duraspace/pcdm/issues/66)
+
+  \</context>
 4. ...feel free to add additional agenda items
 
 ## Minutes
