@@ -6,6 +6,10 @@ The emerging LDP implementation pattern is to use different kinds of LDP contain
 
 The related files are in an LDP BasicContainer without any predicates specifying a relationship between the parent object and the related files:
 
+> **Note for Hydra users:** Currently the `iana:describedby` predicate is used to associate a given `pcdm:File` resource with a single `fcr:metadata` resource, which in turn contains technical metadata about the binary file. Throughout the Hydra stack, there is a lot of code that is making assumptions that there is only one association using `iana:describedby`, and that the object of the association is the `fcr:metadata` resource. Implementing a model that allows a given `pcdm:File` to be associated with a `fcr:metadata` resource as well as multiple `pcdm:File` resources, implies non-trivial code changes throughout the stack.
+
+> As of 31 Aug, 2016, there is expected to be more discussion on whether to stick with the model below, or if there is a different way to model related files containing technical metadata. If you are interested in implementing the model below, it's recommended that you first check the "hydra-tech" Google group, and other communication channels, to see if a different solution has been adopted.
+
 ```
 </object1> a pcdm:Object;
   ldp:contains </object1/files>, </object1/relatedFiles>;
