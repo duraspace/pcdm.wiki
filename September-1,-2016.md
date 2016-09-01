@@ -25,14 +25,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Esmé Cowles
 - Melissa Anez
 - Stefano Cossu
-- Julie Allinson (lurking)
+- Julie Allinson
 - Karen Estlund
 - Bethany Seeger
 - Jared Whiklo
 - Andrew Woods
 - Justin Simpson
 - Mike Giarlo
-- Steve Van Tuyl (from Oregon State?)
+- Steve Van Tuyl
 
 ## Agenda
 
