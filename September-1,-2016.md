@@ -18,7 +18,6 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Simone Sacchi
 - Kevin Ford
 - Andrew Woods
-- David Wilcox
 - Trey Pendragon
 - Mark Matienzo
 - Julie Hardesty
