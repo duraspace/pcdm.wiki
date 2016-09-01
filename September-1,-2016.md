@@ -23,7 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Julie Hardesty, others from Indiana (Heidi Dowding, Amol Khedkar, William Cowan)
 - Adam Wead
 - Esmé Cowles
-- Melissa Inez
+- Melissa Anez
 - Stefano Cossu
 - Julie Allinson (lurking)
 - Karen Estlund
