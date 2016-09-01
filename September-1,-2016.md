@@ -21,6 +21,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Trey Pendragon
 - Mark Matienzo
 - Julie Hardesty
+- Adam Wead
 
 ## Agenda
 
