@@ -20,7 +20,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Andrew Woods
 - Trey Pendragon
 - Mark Matienzo
-- Julie Hardesty, others from Indiana
+- Julie Hardesty, others from Indiana (Heidi Dowding, Amol Khedkar, William Cowan)
 - Adam Wead
 - Esmé Cowles
 - Melissa Inez
