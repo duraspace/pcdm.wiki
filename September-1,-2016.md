@@ -23,6 +23,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Julie Hardesty
 - Adam Wead
 - Esmé Cowles
+- Julie Allinson (lurking)
 
 ## Agenda
 
