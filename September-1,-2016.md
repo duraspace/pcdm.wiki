@@ -20,12 +20,15 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Andrew Woods
 - Trey Pendragon
 - Mark Matienzo
-- Julie Hardesty
+- Julie Hardesty, others from Indiana?
 - Adam Wead
 - Esmé Cowles
 - Melissa Inez
 - Stefano Cossu
 - Julie Allinson (lurking)
+- Karen Estlund
+- Bethany Seeger
+- 
 
 ## Agenda
 
