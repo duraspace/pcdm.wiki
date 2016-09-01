@@ -53,3 +53,25 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Minutes
 
+1. Repeating calls:
+- Frequency? What time?
+    - Andrew: 
+        - This time right now? Thursdays at Noon EST
+        - Monthly came up for GitHub issues
+            - Number of folks agree with Monthly
+            - Karen: allows time to discuss issues online and with community
+    - Andrew:
+        - worth re-doodling? or this?
+        - With amount of folks, just say its a good time
+        - Next call: October 6th at Noon eastern
+            - ??: This is the week of HydraConnect. Falls in middle of lunch slot
+            - Mike: Suspect few folks could make it, should be okay
+        - Stefano: so can move?
+            - Andrew: yes, maybe it can be an opportunity that during Hydraconnect, during lunch, folks can join a PCDM tech call
+        - Clarification: First thursday of the month - Agreed.
+    - Stefano: What is the scope of this call? Rolling out 2.0?
+        - Karen: getting folks together to discuss any issues
+        - Andrew, others: agree
+        - Stefano: so ongoing telephone call about current issues, not related to any specific release or topic. Just PCDM Tech.
+        - Karen: Yes
+        - Nick: Community-driven call, folks can add items to agenda as see fit, rotate folks chairing the call, taking notes, and work through issues
