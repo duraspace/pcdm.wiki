@@ -76,7 +76,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     - Karen: Yes
     - Nick: Community-driven call, folks can add items to agenda as see fit, rotate folks chairing the call, taking notes, and work through issues
 
-###2b. Topics, cleaning out issues for calls == Became, Interoperability Discussion
+###2b. Topics, cleaning out issues for calls, Releases == Became, Interoperability Discussion
 
 - Nick: So we'll just covers topics, the scope discussion above. Lots of stuff to discuss for 2.0
 - Andrew: Highlighting idea of interoperability: 
@@ -129,3 +129,70 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     - Recognizing across the board what is a RWO.
     - How should this RWO be treated? How should the digital content related to this RWO be treated? How is metadata treated? Etc.
     - What is the RWO, what is the digital representation, what is the asset, and where is the descriptive, technical, other metadata found?
+
+###3. PCDM 2.0
+
+- Nick: So, with that, moving to 2.0, disagreements are Filesets, OWL versus RDFS?
+    - OWL versus RDFS can be punted.
+    - Stefano: Filesets need to be figured out, otherwise, we will have interoperability problems down the road
+    - Trey: if we can’t agree to use a Fileset or not, that’s problematic. How would you go about it if you wouldn’t use a Fileset? How do we recognize the options?
+- **Filesets Approach, Questions: **
+- Jared: Has a use case for not using Filesets:
+    - A lot of the objects would not have alternate representations in his repo.
+    - He’d rather avoid that complexity until he needs it.
+    - No metadata that goes onto that single fileset that cannot go onto the actual file.
+    - Or, hasn't seen a good use case for this.
+- Mike: Are we thinking that this is going to be harder than it needs to be? We have a book model we like in Hydra world, use Hydra-Work extension, has Fileset, etc. Islandora doesn’t use Fileset, so we can create a mapping for model understanding? Code to understand each?
+    - (Some general agreement)
+    - Trey: But I’d like to have Fileset as optional in PCDM for the sake of his work.
+    - Stefano?: Is a common understanding that we need something on Filesets to have a interoperable and cross-platform model?
+        - Nick: Islandora is not against Fileset, it’s the mandatory or required nature of a Fileset. 
+    - Stefano: Is this an implementation problem or a modeling problem? Do Filesets make the modeling too complicated? Or make the implementation too complicated?
+        - Jared: A little of both? But for his use case, its more practical - implementation, storage, etc. For him, its pragmatic.
+        - Stefano: So this idea is flexible for later migrations?
+    - From Esmé (IRC): https://docs.google.com/drawings/d/1D3mol7IU42q2oHzg8J1XTiQs9ccBU1XlG_P052gSi_c/edit
+- **Filesets versus RWO/Intellectual Description**: 
+- ?: Filesets in this proposal, they are not just holder of files, but holder of metadata for the intellectual content? More about separation of entities, concepts than anything else?
+    - Nick: Then what would be the purpose of the object?
+    - ?: Anything not representing digital content, i.e. book. So the creator on a Book Object is the author, the creator on a Fileset is the digitizer, etc.
+    - Nick: This is blurring the lines between descriptive and technical metadata.
+    - Jared: And this would assume that the creator on the Fileset is the person created all the derivatives in the Fileset - this is not always true.
+    - ??: A better example, perhaps, is a sculpture. A Fileset is containing different views
+        - ??: Arguably, that’s the use case for Parts. The Fileset's purpose is to group files. Descriptive metadata should apply to content of both of those files. 
+        - Trey?: We used to use Filesets as the filler for an object, i.e. with books, put descriptive metadata on the fileset for the pages.
+        - ??: So, in the case of a compound object, your photograph is an object with two Filesets, one for the front, one for the back? You would **not** want to do this?
+        - Trey: No, we would not want to do this.
+        - ??: So with a book, each page is its own object?
+        - Trey: Yes. If you use Filesets to represent pages, this allows you to have a book Object linked to a PDF that represents the full book, as well as 6 pages with page-specific digital surrogates.
+        - Stefano: So you are separating RWO from the digital surrogate
+        - Simone?: Not comfortable with descriptive metadata on the fileset. RWO description happens at the object levels, and Filesets are information about the digital surrogate.
+    - ??: Thinking of paintings:
+        - Painting object has fileset that represents full painting.
+        - Also has detail view, fileset has detail representations. This would be a part with a separate fileset?
+    - Simone: Thinking of a website being stored. If you don’t have filesets connecting different files (HTML, CSS, etc.) that represent something.
+- **Optional or Restrictions on Filesets**
+- Jared: Don’t have a problem with Filesets, but why can’t this be an optional construct?
+    - Trey: potential agreement here is 
+        - x hasFileset y.
+        - y has file z.
+        - x hasFile z.
+    - Keep filesets as buffer, but can also put files on objects.
+        - Remove domain of hasFile / or at least, reconsider.
+        - Keep hasFileset.
+    - Jared: And, if you don’t have a Fileset, any file attached to that object is a full representation.
+    - Adam?: So, back to Andrew’s point, requiring Fileset means you have to overbuild your system. But it does boil down to the question of if you use PCDM that way, we use PCDM this way, and we switch the back ends, could it operate the same? And we're thinking of a Fileset as a buffer?
+        - Trey: yes, fileset is optional and clearly defined as a buffer between files
+    - Nick: That (the buffer comment) answers the use of Fileset. Does it answer questions about whether or not filesets could standalone - seems so?
+        - ?: Fileset is only place where you find an aggregation of files that have the same source. File might stand by itself. Fileset represents the act of digitizing content.
+        - Trey: Work extension has a 1:n relationship for filesets. So the same cardinality restrictions for hasFileset as hasFile?
+            - So, File can’t be in multiple objects, Fileset is same?
+            - [missed comment]
+            - Esmé: Fileset has to be a representation of the object it is contained by. (comment re: 1:n relationship of Fileset).
+            - Stefano: Has as a use case for having n:n relationship for Filesets. He has digital assets that can be the representation of a Work, but can also be a representation of the Person in the painting. 
+            - Karen, others: Would this not be a relationship between the Work and the Person, and the Fileset remains the digital surrogate only of the Work?
+
+###Moving Forward:
+- Fileset: 
+    - Should be in core, but have to determine nature of it, make it not mandatory.
+    - Need to determine nature and definition of fileset, questions of membership (1:n versus n:n)
+        - Continue to use ticket 57 for discussion of these questions.
