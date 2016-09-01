@@ -22,6 +22,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 - Mark Matienzo
 - Julie Hardesty
 - Adam Wead
+- Esmé Cowles
 
 ## Agenda
 
