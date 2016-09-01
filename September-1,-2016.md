@@ -151,7 +151,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         - Jared: A little of both? But for his use case, its more practical - implementation, storage, etc. For him, its pragmatic.
         - Stefano: So this idea is flexible for later migrations?
     - From Esmé (IRC): https://docs.google.com/drawings/d/1D3mol7IU42q2oHzg8J1XTiQs9ccBU1XlG_P052gSi_c/edit
-- **Filesets versus RWO/Intellectual Description**: 
+- **Filesets versus RWO/Intellectual Description:** 
 - ?: Filesets in this proposal, they are not just holder of files, but holder of metadata for the intellectual content? More about separation of entities, concepts than anything else?
     - Nick: Then what would be the purpose of the object?
     - ?: Anything not representing digital content, i.e. book. So the creator on a Book Object is the author, the creator on a Fileset is the digitizer, etc.
