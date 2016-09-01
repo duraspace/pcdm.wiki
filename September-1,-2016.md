@@ -136,7 +136,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     - OWL versus RDFS can be punted.
     - Stefano: Filesets need to be figured out, otherwise, we will have interoperability problems down the road
     - Trey: if we can’t agree to use a Fileset or not, that’s problematic. How would you go about it if you wouldn’t use a Fileset? How do we recognize the options?
-- **Filesets Approach, Questions: **
+- **Filesets Approach, Questions:**
 - Jared: Has a use case for not using Filesets:
     - A lot of the objects would not have alternate representations in his repo.
     - He’d rather avoid that complexity until he needs it.
@@ -170,7 +170,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
         - Painting object has fileset that represents full painting.
         - Also has detail view, fileset has detail representations. This would be a part with a separate fileset?
     - Simone: Thinking of a website being stored. If you don’t have filesets connecting different files (HTML, CSS, etc.) that represent something.
-- **Optional or Restrictions on Filesets**
+- **Optional or Restrictions on Filesets:**
 - Jared: Don’t have a problem with Filesets, but why can’t this be an optional construct?
     - Trey: potential agreement here is 
         - x hasFileset y.
