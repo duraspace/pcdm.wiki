@@ -1,6 +1,7 @@
 - [Stefano Cossu](https://github.com/scossu)
 - [Esmé Cowles](https://github.com/escowles)
 - [Karen Estlund](https://github.com/kestlund)
+- [Christina Harlow](https://github.com/cmh2166)
 - [Tom Johnson](https://github.com/no-reply)
 - [Danny Lamb](https://github.com/dannylamb/)
 - [Lynette Rayle](https://github.com/elrayle)
