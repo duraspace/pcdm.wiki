@@ -14,13 +14,14 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
-1. pcdm:FileSets
+1. Welcome new Committer, Christina Harlow
+2. pcdm:FileSets
   - Determine requirement
   - Determine definition
   - Review open PR?
-2. Start of Examples / Profiles generation
-3. Wiki updates (minor docs procedure comment)
-3. ...
-4. Feel free to add additional agenda items
+3. Start of Examples / Profiles generation
+4. Wiki updates (minor docs procedure comment)
+5. ...
+6. Feel free to add additional agenda items
 
 ## Minutes
