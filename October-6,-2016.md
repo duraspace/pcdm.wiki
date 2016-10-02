@@ -17,7 +17,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. pcdm:FileSets
   - Determine requirement
   - Determine definition
-2. ...
-3. Feel free to add additional agenda items
+  - Review open PR?
+2. Start of Examples / Profiles generation
+3. Wiki updates (minor docs procedure comment)
+3. ...
+4. Feel free to add additional agenda items
 
 ## Minutes
