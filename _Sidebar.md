@@ -1,11 +1,11 @@
-##Communication
+##PCDM Communication
 
 - [PCDM Google Group](https://groups.google.com/forum/#!forum/pcdm)
 - [PCDM Wiki Homepage](https://github.com/duraspace/pcdm/wiki)
 - IRC: #pcdm on irc.freenode.net
 - [Published ontologies](http://pcdm.org/)
 
-##Wiki Pages
+##PCDM Wiki Pages
 
 ###Community Procedures & Guidelines
 
@@ -15,12 +15,12 @@
 - [PCDM Community Meetings](https://github.com/duraspace/pcdm/wiki/PCDM-Community-Meetings)
 - [Community Resources](https://github.com/duraspace/pcdm/wiki/Community-Resources)
 
-###Work Areas
+###PCDM Work Areas
 
 - [PCDM 2.0 Group of Proposals](https://github.com/duraspace/pcdm/wiki/PCDM-2.0)
 - [Related Files](https://github.com/duraspace/pcdm/wiki/Related-Files)
 - [Works Extension](https://github.com/duraspace/pcdm/wiki/Works-Extension)
-- [Examples & Profiles]()
+- [Examples & Profiles](https://github.com/duraspace/pcdm/wiki/Examples-&-Profiles)
 
 ###Shared Resources
 
