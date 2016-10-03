@@ -20,9 +20,15 @@ We are roughly grouping examples and related resources here by Object Types (thi
 
 ## Object Type Examples & Profiles
 
+### Disk Image
+
+- [Diagram](https://docs.google.com/drawings/d/1NnNerYvaez7nRWlJwcIK0hTg_6t1h01PwrY_I3_xdBs/edit?usp=sharing)
+
 ### Monographs/Books
 
 ### Newspapers & Journals/Periodicals (Include Articles?)
+
+- [Mapping for Welsh Newspapers (Diagram and Notes)](https://wiki.duraspace.org/pages/viewpage.action?pageId=68066807)
 
 ### Images
 
