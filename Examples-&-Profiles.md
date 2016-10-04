@@ -34,6 +34,8 @@ We are roughly grouping examples and related resources here by Object Types (thi
 
 ### Research Datasets
 
+[JISC Research Research Data Shared Service Metadata Profile/Models (includes diagrams and documentation)](https://github.com/jiscresearch/sharedService/tree/master/metadata)
+
 ### Postcards
 
 ### Preservation Resources
