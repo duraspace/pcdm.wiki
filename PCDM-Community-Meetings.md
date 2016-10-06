@@ -1,2 +1,3 @@
 - [[September 1, 2016]]
 - [[October 6, 2016]]
+- [[November 3, 2016]]
