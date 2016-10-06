@@ -13,24 +13,28 @@ For now, we are roughly grouping examples and related resources here by Object T
 ## How can I contribute or help?
 
 1. Please add examples or links to examples of PCDM in action. 
-2. Review the examples gathered and share your input on [the PCDM Google Group](https://groups.google.com/forum/#!forum/pcdm) or through comments on the example, if possible.
+2. Review the examples gathered and share your input on [the PCDM Google Group](https://groups.google.com/forum/#!forum/pcdm) or through comments on the example, if possible. Some threads will be put up on the Groups as this gets filled in.
 3. Discuss emerging best examples and practices on [the PCDM Google Group](https://groups.google.com/forum/#!forum/pcdm).
-4. Add, review, comment on and implement (where applicable/able) PCDM Object Type profiles as they are put forward.
+4. Add, review, comment on and implement (where applicable/able) PCDM Object Type "profiles" as they are put forward.
 5. Wash, rinse, repeat. :-)
 
 ## Object Type Examples & "Profiles"
 
-### Basic Image
+### Basic Images
 
 - [Diagram for large files from Islandora](https://github.com/duraspace/pcdm/wiki/Diagrams#islandora-basic-image)
 
-### Large Image
-
-- [Diagram for large files from Islandora](https://github.com/duraspace/pcdm/wiki/Diagrams#islandora-large-image)
-
-### Disk Image
+### Disk Images
 
 - [Diagram](https://docs.google.com/drawings/d/1NnNerYvaez7nRWlJwcIK0hTg_6t1h01PwrY_I3_xdBs/edit?usp=sharing)
+
+### Geospatial Data
+
+- [Hydra GIS Data Working Group (Includes Diagrams, Docs)](https://wiki.duraspace.org/display/hydra/Hydra+GIS+Data+Modeling+Working+Group)
+
+### Large Images
+
+- [Diagram for large files from Islandora](https://github.com/duraspace/pcdm/wiki/Diagrams#islandora-large-image)
 
 ### Newspapers & Journals/Periodicals (Include Articles?)
 
@@ -39,7 +43,3 @@ For now, we are roughly grouping examples and related resources here by Object T
 ### Research Datasets
 
 - [JISC Research Research Data Shared Service Metadata Profile/Models (includes diagrams and documentation)](https://github.com/jiscresearch/sharedService/tree/master/metadata)
-
-### Geospatial Data
-
-- [Hydra GIS Data Working Group (Includes Diagrams, Docs)](https://wiki.duraspace.org/display/hydra/Hydra+GIS+Data+Modeling+Working+Group)
