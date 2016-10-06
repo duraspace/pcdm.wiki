@@ -12,6 +12,16 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Attendees
 
+ - Nick Ruest
+ - Simone Sacchi
+ - Jared Whiklo
+ - Danny Lamb
+ - Shawn Averkamp
+ - Marcus Barnes
+ - Kim Pham
+ - Christina Harlow
+ - Esme Cowles
+
 ## Agenda
 
 1. Welcome new Committer, Christina Harlow
