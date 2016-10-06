@@ -18,19 +18,23 @@ For now, we are roughly grouping examples and related resources here by Object T
 4. Add, review, comment on and implement (where applicable/able) PCDM Object Type profiles as they are put forward.
 5. Wash, rinse, repeat. :-)
 
-## Object Type Examples & Profiles
+## Object Type Examples & "Profiles"
+
+### Basic Image
+
+- [Diagram for large files from Islandora](https://github.com/duraspace/pcdm/wiki/Diagrams#islandora-basic-image)
+
+### Large Image
+
+- [Diagram for large files from Islandora](https://github.com/duraspace/pcdm/wiki/Diagrams#islandora-large-image)
 
 ### Disk Image
 
 - [Diagram](https://docs.google.com/drawings/d/1NnNerYvaez7nRWlJwcIK0hTg_6t1h01PwrY_I3_xdBs/edit?usp=sharing)
 
-### Monographs/Books
-
 ### Newspapers & Journals/Periodicals (Include Articles?)
 
 - [Mapping for Welsh Newspapers (Diagram and Notes)](https://wiki.duraspace.org/pages/viewpage.action?pageId=68066807)
-
-### Images
 
 ### Research Datasets
 
@@ -39,5 +43,3 @@ For now, we are roughly grouping examples and related resources here by Object T
 ### Geospatial Data
 
 - [Hydra GIS Data Working Group (Includes Diagrams, Docs)](https://wiki.duraspace.org/display/hydra/Hydra+GIS+Data+Modeling+Working+Group)
-
-### Preservation Resources
