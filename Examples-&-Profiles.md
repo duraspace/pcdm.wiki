@@ -22,7 +22,7 @@ For now, we are roughly grouping examples and related resources here by Object T
 
 ### Basic Images
 
-- [Diagram for large files from Islandora](https://github.com/duraspace/pcdm/wiki/Diagrams#islandora-basic-image)
+- [Diagram for basic image files from Islandora](https://github.com/duraspace/pcdm/wiki/Diagrams#islandora-basic-image)
 
 ### Disk Images
 
