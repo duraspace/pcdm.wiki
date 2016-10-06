@@ -14,7 +14,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
  - Nick Ruest
  - Simone Sacchi
- - Jared Whiklo
+ - Jared Whiklo :star: 
  - Danny Lamb
  - Shawn Averkamp
  - Marcus Barnes
