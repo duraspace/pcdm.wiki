@@ -43,3 +43,7 @@ For now, we are roughly grouping examples and related resources here by Object T
 ### Research Datasets
 
 - [JISC Research Research Data Shared Service Metadata Profile/Models (includes diagrams and documentation)](https://github.com/jiscresearch/sharedService/tree/master/metadata)
+
+### Archival Collections
+
+- [Mapping for archival materials in nested folder structure. Includes diagram, METS file, XSL, and PCDM-based JSON file] (https://github.com/BCDigLib/Hybox-PCDM)
