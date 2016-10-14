@@ -48,8 +48,8 @@ For now, we are roughly grouping examples and related resources here by Object T
 
 - [Mapping for archival materials in nested folder structure. Includes diagram, METS file, XSL, and PCDM-based JSON file] (https://github.com/BCDigLib/Hybox-PCDM)
 
-### Dissertations
+### Dissertations and/or Theses
 
-- [Single file dissertation (includes diagram and narrative)]
+- [Single file dissertation/thesis (includes diagram and narrative)] (https://github.com/duraspace/pcdm/wiki/Single-File-Dissertation-Thesis)
 - [Multi-file dissertation (includes diagram and narrative)]
 
