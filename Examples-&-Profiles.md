@@ -43,6 +43,7 @@ For now, we are roughly grouping examples and related resources here by Object T
 ### Research Datasets
 
 - [JISC Research Research Data Shared Service Metadata Profile/Models (includes diagrams and documentation)](https://github.com/jiscresearch/sharedService/tree/master/metadata)
+- [Research Dataset (includes diagram and narrative)] ()
 
 ### Archival Collections
 
