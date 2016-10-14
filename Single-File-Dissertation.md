@@ -5,5 +5,5 @@ This model describes a dissertation or thesis object that is comprised of a sing
 ![](https://docs.google.com/drawings/d/1Gw5KrOjfSsPoerSJZSEu9bP_J9A3Y_-pG2LmRL07HnI/pub?w=644&h=483)
 
 ## Submitter: 
-Steve Van Tuyl - Oregon State University
+Steve Van Tuyl - @vantuyls - Oregon State University
 
