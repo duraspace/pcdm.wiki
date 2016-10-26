@@ -1,14 +1,14 @@
 ---
-title: Single File Dissertations or Theses
-author: Steve Van Tuyl
-date: 2016-10-26
-profile:
+|title: Single File Dissertations or Theses
+|author: Steve Van Tuyl
+|date: 2016-10-26
+|profile:
     organization: Oregon State University
     project: 
     namespaces:
 ---
 
-# Single File Dissertations and Theses
+
 
 ## Introduction
 
