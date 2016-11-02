@@ -24,32 +24,3 @@ This model describes a dissertation or thesis object that is comprised of a sing
 
 ![](https://docs.google.com/drawings/d/1Gw5KrOjfSsPoerSJZSEu9bP_J9A3Y_-pG2LmRL07HnI/pub?w=644&h=483)
 
-
-### `ex:Widget < pcdm:Object`
-
-Entailment with `owl:Thing` (from `ex:bogusPredicate`). 
-
-```turtle
-ex:Widget a rdfs:Class ; 
-    owl:equivalentClass <http://purl.org/NET/raul#Widget> . 
-```
-
-| Field            | Predicate                | Recommendation | Expected Value        | Obligation |
-| ---------------- | ------------------------ | -------------- | --------------------- | ---------- |
-| *bogosity*       | `ex:bogusPredicate`      | MUST           | Literal               | {0,n}      |
-
-
-
-### `ex:WidgetCollection < pcdm:Collection`
-
-| Field            | Predicate                | Recommendation | Expected Value | Obligation |
-| ---------------- | ------------------------ | -------------- | -------------- | ---------- |
-| *part of*        | `pcdm:hasRelatedObject`  | SHOULD NOT     |                | {0,0}      |
-
-## Usage
-
-
-
-
-
-
