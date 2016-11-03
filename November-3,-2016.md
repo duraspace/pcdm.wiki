@@ -28,3 +28,23 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 3. Feel free to add additional agenda items
 
 ## Minutes
+### FileSets
+Summary of recent Hydra FileSet group discussions:
+* We do want to use FileSets to aggregate Files, without having additional baggage of membership
+* Happy to accommodate other use cases that don't need FileSets
+* Some development work in Hydra to improve FileSet functionality
+* Work trying to reconcile different implementations between Art Institute of Chicago, Princeton, and
+  WGBH/Indiana.  How much is working around missing functionality, and how much is fundamental modeling differences?
+* The minutes and diagrams we've produced should be posted to PCDM mailing list, and will be posted shortly if they
+  haven't been already.
+
+### PCDM profiles and template
+General impressions of the template:
+* Looks very involved, and a great level of documentation to have
+* But also looks like a high bar to meet.
+* General agreement that it's fine to share what you have and not worry about being complete
+
+Should we have a repo for these, instead of wiki pages?  Volunteers to try to use the template:
+* Tufts 
+* Josh: Newspaper
+* Oregon: Data
