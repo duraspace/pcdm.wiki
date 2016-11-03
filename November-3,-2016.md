@@ -15,7 +15,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Agenda
 
 1. pcdm:Filesets
-2. Proposed PCDM profile template ([Google group discussion](https://groups.google.com/d/topic/pcdm/8RDGpPHQtj4/discussion), [template and example](https://gist.github.com/anarchivist/981d25acfc1b92ac93a7cf2a9049b4c8))
+2. Proposed PCDM profile template ([Google group discussion](https://groups.google.com/d/topic/pcdm/8RDGpPHQtj4/discussion), [template and example](https://gist.github.com/anarchivist/981d25acfc1b92ac93a7cf2a9049b4c8)) -- potentially hold since @anarchivist can't make the call
 3. Feel free to add additional agenda items
 
 ## Minutes
