@@ -11,6 +11,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #pcdm on irc.freenode.net
 
 ## Attendees
+* Steve Van Tuyl (Oregon State University)
+* Greg Luis (Oregon State University)
+* Brandon Straley (Oregon State University)
 
 ## Agenda
 
