@@ -19,6 +19,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Jared Whiklo
 * Josh Westguard
 * Danny Lamb
+* Bryan Brown
 
 ## Agenda
 
