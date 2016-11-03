@@ -14,6 +14,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Steve Van Tuyl (Oregon State University)
 * Greg Luis (Oregon State University)
 * Brandon Straley (Oregon State University)
+* Esme Cowles
+* Karen Estlund
+* Jared Whiklo
+* Josh Westguard
+* Danny Lamb
 
 ## Agenda
 
