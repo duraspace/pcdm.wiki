@@ -53,5 +53,5 @@ For now, we are roughly grouping examples and related resources here by Object T
 ### Dissertations and/or Theses
 
 - [Single file dissertation/thesis (includes diagram and narrative)] (https://github.com/duraspace/pcdm/wiki/Single-File-Dissertations-or-Theses)
-- [Multi-file dissertation/thesis (includes diagram and narrative)] (https://github.com/duraspace/pcdm/wiki/Multi-File-Dissertation-Thesis)
+- [Multi-file dissertation/thesis (includes diagram and narrative)] (https://github.com/duraspace/pcdm/wiki/Multi-File-Dissertation-or-Thesis)
 
