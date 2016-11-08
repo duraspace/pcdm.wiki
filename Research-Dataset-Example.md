@@ -21,6 +21,3 @@ A condition of the deposit, set by the depositor, is that the data files represe
 
 ## Model Diagram
 ![](https://docs.google.com/drawings/d/1BFqYwsBNksvOVcy7Dvle9nsMSwbG_tsRlXpLeSaStXE/pub?w=1128&h=902)
-
-## Submitter: 
-Steve Van Tuyl - @vantuyls - Oregon State University
