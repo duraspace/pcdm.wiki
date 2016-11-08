@@ -1,3 +1,13 @@
+
+title: Research Dataset
+author: Steve Van Tuyl
+date: 2016-11-08
+profile:
+>organization: Oregon State University
+>project:
+>namespaces:
+
+
 ## Narrative
 This model describes a research dataset of geospatial data (netCDF files) representing global average temperature for a number of individual years and an average of all years of temperature. The data packages is comprised of: 
 * - [ ] a readme file that describes the contents of the dataset and basic information about how to use the data
