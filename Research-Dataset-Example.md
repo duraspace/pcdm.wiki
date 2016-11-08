@@ -1,11 +1,11 @@
 
-title: Research Dataset
-author: Steve Van Tuyl
-date: 2016-11-08
-profile:
->organization: Oregon State University
->project:
->namespaces:
+title: Research Dataset  
+author: Steve Van Tuyl  
+date: 2016-11-08  
+profile:  
+>organization: Oregon State University  
+>project:  
+>namespaces:  
 
 
 ## Narrative
