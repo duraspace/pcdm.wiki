@@ -1,4 +1,3 @@
----
 title: Multi File Dissertation or Thesis
 author: Steve Van Tuyl
 date: 2016-11-08
@@ -6,7 +5,6 @@ profile:
     organization: Oregon State University
     project: 
     namespaces:
----
 
 ## Introduction
 This model describes a dissertation or thesis object that is comprised of a multiple parts. This type of object is sometimes referred to as Manuscript Dissertation and includes a set of documents that form the components of a single intellectual object, the dissertation/thesis. An example is a dissertation that is made up of three individual manuscripts that were submitted to academic journals for publication. These manuscripts are presented as a set of files for the purposes of meeting dissertation requirements and are not collapsed into a single intellectual object.
