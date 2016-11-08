@@ -44,7 +44,7 @@ For now, we are roughly grouping examples and related resources here by Object T
 
 - [JISC Research Research Data Shared Service Metadata Profile/Models (includes diagrams and documentation)](https://github.com/jiscresearch/sharedService/tree/master/metadata)
 - [Research Dataset with AIP/DIP Packages Model and Metadata Profile (includes diagrams and documentation)] (https://docs.google.com/document/d/1QPw9kLqRFzI5aStRr3nlBqqj5BzkI3eFZY4zNjOmo8w/edit) - created for Jisc Filling the Digital Preservation Gap Project
-- [Research Dataset (includes diagram and narrative)] ()
+- [Research Dataset (includes diagram and narrative)] (https://github.com/duraspace/pcdm/wiki/research-dataset-example)
 
 ### Archival Collections
 
