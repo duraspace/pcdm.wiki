@@ -11,7 +11,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #pcdm on irc.freenode.net
 
 ## Attendees
-* Bryan Brown
+* Bryan Brown :chicken:
 
 ## Agenda
 
