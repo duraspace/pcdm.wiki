@@ -17,6 +17,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 1. PCDM Call procedure
   - Should we have a rotating chair to make sure meetings happen?
 2. [Embargo discussion](https://github.com/duraspace/pcdm/issues/70)
+2. PCDM FileSets... what is the state of the conversation?
 3. Feel free to add additional agenda items
 
 ## Minutes
