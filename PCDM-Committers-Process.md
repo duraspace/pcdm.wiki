@@ -25,24 +25,6 @@ Committers share the following responsibilities:
 * Ensure code contributions are properly licensed
 * Guide and mentor new committers
 
-## Committers
-
-The following is an alphabetized list of the current PCDM committers:
-
-| Name             | Organization                      |
-|------------------|-----------------------------------|
-| Stefano Cossu    | Art Institute of Chicago          |
-| Esmé Cowles      | Princeton University              |
-| Karen Estlund    | Penn State University             |
-| Tom Johnson      | DPLA                              |
-| Danny Lamb       | discoverygarden inc.              |
-| Lynette Rayle    | Cornell University                |
-| Nick Ruest       | York University                   |
-| Rob Sanderson    | Stanford University               |
-| Jon Stroop       | Princeton University              |
-| Andrew Woods     | Duraspace                         |
-
-
 ## Guidelines for assessing new candidates for committership
 
 When a contributor is nominated to become a committer, the following guidelines should be used by existing committers to evaluate the nominee's suitability.
