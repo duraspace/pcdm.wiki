@@ -1,4 +1,4 @@
-The Portland Common Data Model (PCDM) is open source and released under an Apache 2.0 license. The ontology, software and associated documentation is developed collectively by a community of contributors and committers. All interested community members are encouraged to contribute to the project. Contributors who demonstrate sustained engagement with the project through quality participation in meetings, mailing lists, documentation and code updates can be nominated by existing committers to also become a committers. It should be emphasized that committers need not be limited to software developers. Community members with skills in documentation and testing, for example, can also be committers.
+The Portland Common Data Model (PCDM) is open source and released under an Apache 2.0 license. The ontology, software and associated documentation is developed collectively by a community of [contributors](PCDM Contributors) and [committers](PCDM Committers). All interested community members are encouraged to contribute to the project. Contributors who demonstrate sustained engagement with the project through quality participation in meetings, mailing lists, documentation and code updates can be nominated by existing committers to also become a committers. It should be emphasized that committers need not be limited to software developers. Community members with skills in documentation and testing, for example, can also be committers.
 
 ## Rights
 
@@ -41,7 +41,7 @@ How do we evaluate? By the interactions they have through mail. By how clear the
 
 How do we evaluate? By the interactions they have through mail. Do they help to answer questions raised on the mailing list; do they show a helpful attitude and respect for other's ideas.
 
-### Committment
+### Commitment
 
 How do we evaluate? By time, by sticking through tough issues, by helping on not-so-fun tasks as well.
 
