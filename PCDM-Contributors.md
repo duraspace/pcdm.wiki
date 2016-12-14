@@ -7,7 +7,6 @@ PCDM has a broad community of supporters who have contributed to PCDM through us
 1. Tom Burton-West
 1. [Mark Bussey](https://github.com/mark-dce)
 1. [Chris Colvard](https://github.com/cjcolvar)
-1. [blimey74](https://github.com/blimey74)
 1. [David Chandek-Stark](https://github.com/dchandekstark)
 1. [Carolyn Cole](https://github.com/cam156)
 1. [Aaron Coburn](https://github.com/acoburn)
@@ -56,6 +55,7 @@ PCDM has a broad community of supporters who have contributed to PCDM through us
 1. [Justin Simpson](https://github.com/jhsimpson)
 1. [Adam Soroka](https://github.com/ajs6f)
 1. [Jon Stroop](https://github.com/jpstroop)
+1. [James Treacy](https://github.com/blimey74)
 1. [James Van Mil](https://github.com/jamesvanmil)
 1. [Steve Van Tuyl](https://github.com/vantuyls)
 1. [Simeon Warner](https://github.com/zimeon)
