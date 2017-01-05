@@ -52,6 +52,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
             1. General call consensus this should be a separate thread
             2. Who will bring this up as a new ticket?
                 1. Matienzo will create the new ticket.
+            3. New Ticket: https://github.com/duraspace/pcdm/issues/71
 3. PCDM FileSets... what is the state of the conversation?
     1. Brought up by Andrew Woods: There were a couple of different in-person and online conversations about filesets, how that gets incorporated into set of ontologies, etc. What is the state of things? Is there a concrete answer? Good to get this out to broader PCDM community if so.
         1. Esmé: resolution of previous discussions was some acceptance of having Filesets be in core ontology, definitely have them in an extension, but not requiring them. They’d have to be optional/sidecar deal. Work going on in Hydra community now are on how Filesets are working in new Hydra stack (https://wiki.duraspace.org/pages/viewpage.action?pageId=78163689), and is focusing on functionality and discoverability concerns there. There may be some modeling outcomes of that, or maybe not - the HydraWorks extension ontology works reasonably well for this and might be enough.
@@ -69,5 +70,5 @@ Other notes:
 - Esmé: there is a Hydra Filesets Working Group meeting in about half an hour, anyone can join. https://wiki.duraspace.org/display/hydra/FileSets+Working+Group
 
 ## Next Meeting
-* Date: Thursday, [February 2, 2017]
+* Date: Thursday, [[February 2, 2017]]
 * Chair: Esme Cowles
