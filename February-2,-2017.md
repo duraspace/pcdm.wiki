@@ -11,11 +11,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #pcdm on irc.freenode.net
 
 ## Attendees
-* Nick Ruest
+* 
 
 ## Agenda
 
-1. #pcdm irclogger - http://irclogs.pcdm.org/
-2. Feel free to add additional agenda items
+1. Feel free to add additional agenda items
 
 ## Minutes
