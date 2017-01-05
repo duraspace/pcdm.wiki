@@ -10,6 +10,11 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Join the #pcdm chat room via [Freenode Web IRC](http://webchat.freenode.net/) (enter a unique nick)
   * Or point your IRC client to #pcdm on irc.freenode.net
 
+## Faciliator/Notetaker
+
+* Facilitator: Esmé Cowles
+* Notetaker: TBA
+
 ## Attendees
 * 
 
