@@ -46,6 +46,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
             2. But there are gaps in PSO ontology - such as specifying an ip range that can/cannot view an object.
             3. Diego mentions WebAC + WebACL, Matienzo mentioned breaking out ip authentication into separate thread.
             4. bcail mentioned used case of limiting by ip range but also being able to give people personal access.
+            5. [from irc chatter] try to use existing PSO / models + ontologies where possible, create breakout issues for lacunae (like with ip ranges).
         2. Circled back to question of: What attributes of an embargo are there? Can attach directly to primary resource?
         3. IP Ranges break out:
             1. General call consensus this should be a separate thread
