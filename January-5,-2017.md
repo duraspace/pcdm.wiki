@@ -35,5 +35,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Minutes
 
 ## Next Meeting
-Date: Thursday, Feb. 2 2017
-Chair: Esme Cowles
+* Date: Thursday, Feb. 2 2017
+* Chair: Esme Cowles
