@@ -22,6 +22,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Juliet Hardesty
 * Danny Lamb
 * Esme Cowles
+* Andrew Woods
 
 ## Agenda
 
