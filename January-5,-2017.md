@@ -11,6 +11,17 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
   * Or point your IRC client to #pcdm on irc.freenode.net
 
 ## Attendees
+* Bryan Brown 🐔 
+* Christina Harlow ✏️ 
+* Nick Ruest
+* Mark Matienzo
+* Betsy Post
+* Chris Mayo
+* Ben Cail
+* Diego Pino
+* Juliet Hardesty
+* Danny Lamb
+* Esme Cowles
 
 ## Agenda
 
@@ -22,3 +33,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 5. Feel free to add additional agenda items
 
 ## Minutes
+
+## Next Meeting
+Date: Thursday, Feb. 2 2017
+Chair: Esme Cowles
