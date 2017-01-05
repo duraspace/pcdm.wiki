@@ -69,5 +69,5 @@ Other notes:
 - Esmé: there is a Hydra Filesets Working Group meeting in about half an hour, anyone can join. https://wiki.duraspace.org/display/hydra/FileSets+Working+Group
 
 ## Next Meeting
-* Date: Thursday, Feb. 2 2017
+* Date: Thursday, [February 2, 2017]
 * Chair: Esme Cowles
