@@ -20,6 +20,8 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Agenda
 
+1. Newspaper modeling: hasMember vs. hasRelatedObject to link from issues to articles
+1. Upcoming conferences: critical mass for in-person discussions?
 1. Feel free to add additional agenda items
 
 ## Minutes
