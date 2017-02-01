@@ -18,6 +18,9 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Attendees
 * 
 
+## Regrets
+* Mark Matienzo (Stanford)
+
 ## Agenda
 
 1. Newspaper modeling: hasMember vs. hasRelatedObject to link from issues to articles
