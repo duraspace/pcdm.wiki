@@ -57,5 +57,5 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
     - Karen E. will create a Google form to solicit feedback/signups
 1. How to get more people on these calls?:
     - Remind folks on other calls
-    - Some folks are tasked with reporting back for other groups, so raw attendance may not reflect wider interest in the content discussed on these calls
+    - Some folks are tasked with reporting back for other groups, so raw attendance may not fully reflect the extents of wider interest in the content discussed on these calls
 1. Karen E. volunteered to facilitate next month's call.
