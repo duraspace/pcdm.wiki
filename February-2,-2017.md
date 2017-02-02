@@ -20,6 +20,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 
 ## Regrets
 * Mark Matienzo (Stanford)
+* Nick Ruest (York University)
 
 ## Agenda
 
