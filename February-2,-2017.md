@@ -16,7 +16,7 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 * Notetaker: Joshua Westgard (Maryland)
 
 ## Attendees
-* Brian Brown (Florida State)
+* Bryan Brown (Florida State)
 * Betsy Post and Chris Mayo (Boston College)
 * Karen Estlund (Penn State)
 
