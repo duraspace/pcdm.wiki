@@ -13,10 +13,10 @@ This meeting is a hybrid teleconference and IRC chat. Anyone is welcome to join.
 ## Faciliator/Notetaker
 
 * Facilitator: Esmé Cowles
-* Notetaker: TBA
+* Notetaker: Joshua Westgard
 
 ## Attendees
-* 
+* Joshua Westgard
 
 ## Regrets
 * Mark Matienzo (Stanford)
