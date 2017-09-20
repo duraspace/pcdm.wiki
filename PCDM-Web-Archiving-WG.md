@@ -15,6 +15,8 @@ We will coordinate call details via the PCDM Google Group, but put your name bel
 - Christina Harlow
 - Nick Ruest
 - Ilya Kreymer
+- Anna Perricci
+- [Your Name Here]
 
 ## Kick Off Agenda
 
