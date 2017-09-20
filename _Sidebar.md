@@ -7,7 +7,7 @@
 
 ## Wiki Pages
 
-### Community Procedures & Guidelines
+### Community Guidelines
 
 - [PCDM Committers](https://github.com/duraspace/pcdm/wiki/PCDM-Committers)
 - [PCDM Committers Process](https://github.com/duraspace/pcdm/wiki/PCDM-Committers-Process)
@@ -15,7 +15,7 @@
 - [PCDM Community Meetings](https://github.com/duraspace/pcdm/wiki/PCDM-Community-Meetings)
 - [Community Resources](https://github.com/duraspace/pcdm/wiki/Community-Resources)
 
-### Work Areas & Working Groups
+### Work Areas & Groups
 
 - [PCDM & Web Archives Working Group](https://github.com/duraspace/pcdm/wiki/PCDM-Web-Archiving-WG)
 - [PCDM 2.0 Group of Proposals](https://github.com/duraspace/pcdm/wiki/PCDM-2.0)
