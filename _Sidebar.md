@@ -15,8 +15,9 @@
 - [PCDM Community Meetings](https://github.com/duraspace/pcdm/wiki/PCDM-Community-Meetings)
 - [Community Resources](https://github.com/duraspace/pcdm/wiki/Community-Resources)
 
-### Work Areas
+### Work Areas & Working Groups
 
+- [PCDM & Web Archives Working Group](https://github.com/duraspace/pcdm/wiki/PCDM-Web-Archiving-WG)
 - [PCDM 2.0 Group of Proposals](https://github.com/duraspace/pcdm/wiki/PCDM-2.0)
 - [Related Files](https://github.com/duraspace/pcdm/wiki/Related-Files)
 - [Works Extension](https://github.com/duraspace/pcdm/wiki/Works-Extension)
