@@ -6,7 +6,7 @@ Beyond that, we're just pulling this together and welcome input!
 
 ## Kick Off Call Details
 
-Our open to anyone, informational first call will be Thursday, October 12, at [Noon Eastern / 9 AM Pacific](https://www.timeanddate.com/worldclock/fixedtime.html?msg=PCDM+Web+Archiving+Modeling+Kick+Off&iso=20171012T09&p1=224&ah=1). We will use this Zoom link: https://stanford.zoom.us/j/612948313 And you can also call in via these numbers:
+Our open to anyone, informational first call will be Thursday, October 12, at [Noon Eastern / 9 AM Pacific](https://www.timeanddate.com/worldclock/fixedtime.html?msg=PCDM+Web+Archiving+Modeling+Kick+Off&iso=20171012T09&p1=224&ah=1). We will use this Zoom link: https://stanford.zoom.us/j/612948313 And you can also call in via phone or internationally using these details (click `details` to expand).
 
 <details>
 Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/612948313
@@ -20,6 +20,7 @@ Or Telephone:
     Meeting ID: 612 948 313
     SIP: 612948313@zoomcrc.com
 </details>
+
 
 We will remind + continue to coordinate details via the PCDM Google Group, but put your name below if you hope to take part (so we can start to generate a head count as well as send you the meeting information / calendar invite directly).
 
