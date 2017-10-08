@@ -26,7 +26,7 @@ Or Telephone:
 </details>
 
 
-We will remind + continue to coordinate details via the PCDM Google Group, but put your name below if you hope to take part (so we can start to generate a head count as well as send you the meeting information / calendar invite directly).
+We will remind + continue to coordinate details via the PCDM Google Group, but put your name below if you hope to take part (so we can start to generate a head count as well as send you the meeting information / calendar invite directly). Test.
 
 ## Interested Folks in Participating
 
