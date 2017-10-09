@@ -34,7 +34,8 @@ We will remind + continue to coordinate details via the PCDM Google Group, but p
 - Nick Ruest
 - Ilya Kreymer
 - Anna Perricci
-- Eoin Kilfeather
+- Eoin Kilfeather (NLIreland)
+- Conor Sheehan (NLIreland)
 - Graham Hukill
 - Greg Wiedeman
 - Dragan Espenschied
