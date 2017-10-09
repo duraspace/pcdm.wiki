@@ -41,6 +41,7 @@ We will remind + continue to coordinate details via the PCDM Google Group, but p
 - Dragan Espenschied
 - Martin Klein
 - Josh Westgard
+- Peter Van Garderen
 - [Your Name Here]
 
 ## Kick Off Agenda
