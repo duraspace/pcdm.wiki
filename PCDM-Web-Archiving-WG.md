@@ -42,7 +42,7 @@ We will remind + continue to coordinate details via the PCDM Google Group, but p
 - Martin Klein
 - Josh Westgard
 - Peter Van Garderen
-- [Your Name Here]
+- Julienne Pascoe
 
 ## Kick Off Agenda
 
