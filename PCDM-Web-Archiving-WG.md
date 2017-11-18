@@ -43,6 +43,7 @@ We will remind + continue to coordinate details via the PCDM Google Group, but p
 - Josh Westgard
 - Peter Van Garderen
 - Julienne Pascoe
+- Mark Matienzo
 - [add your name here]
 
 ## Kick Off Agenda
