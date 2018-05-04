@@ -6,7 +6,6 @@
 - [Mark Matienzo](https://github.com/anarchivist)
 - [Danny Lamb](https://github.com/dannylamb/)
 - [Lynette Rayle](https://github.com/elrayle)
-- [Nick Ruest](https://github.com/ruebot)
 - [Rob Sanderson](https://github.com/azaroth42)
 - [Jon Stroop](https://github.com/jpstroop)
 - [Andrew Woods](https://github.com/awoods)
