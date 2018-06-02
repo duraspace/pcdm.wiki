@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Portland Common Data Model (PCDM) is a flexible, extensible domain model that is intended to underlie a wide array of repository and DAMS applications. The primary objective of this model is to establish a framework that developers of tools (e.g., Hydra-based engines, such as Sufia, Curate, Worthwhile, Avalon; Islandora; custom Fedora sites) can use for working with models in a general way, allowing adopters to easily use custom models with any tool. Given this interoperability goal, the initial work has been focused on structural metadata and access control, since these are the key actionable metadata.
+The Portland Common Data Model (PCDM) is a flexible, extensible domain model that is intended to underlie a wide array of repository and DAMS applications. The primary objective of this model is to establish a framework that developers of tools (e.g., Samvera-based engines, such as Hyrax, Hyku, Sufia, and Avalon; Islandora; custom Fedora sites) can use for working with models in a general way, allowing adopters to easily use custom models with any tool. Given this interoperability goal, the initial work has been focused on structural metadata and access control, since these are the key actionable metadata.
 
 To encourage adoption, this model must support the most complex use cases, which include rich hierarchies of inter-related collections and works, but also elegantly support the simplest use cases, such as a single user-contributed file with a few fields of metadata. It must provide a compact interface that tool developers can easily implement, but also be extensible enough for adopters to customize to their local needs.
 
@@ -12,7 +12,7 @@ As the community migrates to Fedora 4, much of our metadata is migrating to RDF.
 
 ## Scope
 
-Work on this model extends across multiple communities, but there is no expectation that everyone in these communities will want to use this model. Initial discussions were focused on interoperability within the Hydra community (including some who use non-Fedora backends) and then expanded to include people who use Islandora and other tools. This diversity, and the diversity of use cases discussed, means that we don't expect every adopter to implement this model in the same way or with the same tools. We expect implementers to extend this model to fit their local needs, and hope that the model will help provide a framework for implementers to share RDF vocabularies and implementations.
+Work on this model extends across multiple communities, but there is no expectation that everyone in these communities will want to use this model. Initial discussions were focused on interoperability within the Hydra (now Samvera) community (including some who use non-Fedora backends) and then expanded to include people who use Islandora and other tools. This diversity, and the diversity of use cases discussed, means that we don't expect every adopter to implement this model in the same way or with the same tools. We expect implementers to extend this model to fit their local needs, and hope that the model will help provide a framework for implementers to share RDF vocabularies and implementations.
 
 ## Namespaces
 
@@ -174,15 +174,15 @@ General notes about Technical Metadata:
 
 ### Rights Metadata
 
-The [Rights Metadata Recommendation](https://wiki.duraspace.org/display/hydra/Rights+Metadata+Recommendation) provides guidelines for recording rights metadata.
+The [Rights Metadata Recommendation](https://wiki.duraspace.org/display/samvera/Rights+Metadata+Recommendation) provides guidelines for recording rights metadata.
 
 ## Appendix II. Related Resources
 
 The finer points of this model and how to implement it in Fedora 4/LDP are still under active discussion. Below are the current working documents:
 
-* The [Hydra Metadata Working Group](https://wiki.duraspace.org/display/hydra/Hydra+Metadata+Working+Group) has been meeting to discuss technical, descriptive, and rights metadata, in addition to unresolved structural metadata issues.
+* The [Samvera Metadata Interest Group](https://wiki.duraspace.org/display/samvera/Samvera+Metadata+Interest+Group) facilitates discussion of technical, descriptive, and rights metadata, in addition to unresolved structural metadata issues.
 * [LDP-PCDM-F4 In Action](https://wiki.duraspace.org/display/FEDORA4x/LDP-PCDM-F4+In+Action) provides a detailed walkthrough of creating PCDM objects and files in Fedora 4 using the LDP protocol.  The walkthrough is also available as a [Github repository](https://github.com/awead/ldp-pcdm) containing the files and shell scripts.
-* [Hydra::PCDM](https://github.com/projecthydra-labs/hydra-pcdm) - Hydra implementation of the PCDM model.
+* [Hydra::PCDM](https://github.com/samvera/hydra-pcdm) - Samvera (formerly Hydra) implementation of the PCDM model.
 
 ## Prior Work
 
