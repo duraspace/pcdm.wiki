@@ -165,7 +165,7 @@ Different adopters will adopt different conventions for how to use these classes
 
 ### Technical Metadata
 
-The [Technical Metadata Application Profile](https://wiki.duraspace.org/display/hydra/Technical+Metadata+Application+Profile) defines properties for expressing technical metadata about files, etc.  Please use that as a definitive reference and add any comments or make changes directly on that page.
+The [Technical Metadata Application Profile](https://wiki.duraspace.org/display/samvera/Technical+Metadata+Application+Profile) defines properties for expressing technical metadata about files, etc.  Please use that as a definitive reference and add any comments or make changes directly on that page.
 
 General notes about Technical Metadata:
 
