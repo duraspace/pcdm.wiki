@@ -56,7 +56,7 @@ An Object is an intellectual entity, sometimes called a "work", "digital object"
 
 #### Subclass of: ore:Aggregation
 
-A Collection is a group of resources. Collections have descriptive metadata, access metadata, and may links to Objects and/or Collections. By default, member Objects and Collections are an unordered set, but can be ordered using the ORE Proxy class (see Ordering extension below).
+A Collection is a group of resources. Collections have descriptive metadata, access metadata, and may link to Objects and/or Collections. By default, member Objects and Collections are an unordered set, but can be ordered using the ORE Proxy class (see Ordering extension below).
 
 | Property | Range | Usage | Obligation |
 |----------|-------|-------|------------|
