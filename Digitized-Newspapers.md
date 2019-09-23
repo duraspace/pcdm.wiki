@@ -1,14 +1,11 @@
----
+
 title: Digitized Newspapers
-
 author: Eben English
-
 date: 2017-09-08
-
 profile:
 >organization: Samvera Newspapers Interest Group
 >project: Samvera Newspapers Interest Group
----
+
 
 ## Introduction
 This model describes digitized newspaper content, and is intended to inform the development of RDF-based models for all types of newspaper content objects (titles, containers, issues, pages, articles, files), such as would be used in Samvera- or Islandora-based digital asset management applications.
@@ -21,7 +18,8 @@ This model was greatly informed by earlier efforts from [National Library of Wal
 
 ## Model
 
-TK
+file:///home/eben/WebServicesShare/RepositoryServices/Hydra/IMLS_Newspaper_Grant/Project%20documentation/Newspapers-PCDM-Model_2019-09-23_access860.jpg
+
 
 ### `NewspaperTitle`
 This is a `pcdm:Object` serving as an abstract intellectual container for one or more issues of a specific newspaper title (e.g. _The Bloom Picayune_). This object serves as a parent for `NewspaperIssue` and `NewspaperContainer` objects.
@@ -75,7 +73,7 @@ This object type has no corresponding object in the IIIF Presentation API model.
 # example RDF graph
 <https://example.org/newspaper_containers/1> a pcdm:Object ;
     pcdm:memberOf <https://example.org/newspaper_titles/1> ;
-    dcterms:title "New York Herald Tribune" ;
+    dcterms:title "New York Daily Inquirer" ;
     dcterms:type <http://id.loc.gov/vocabulary/graphicMaterials/tgm006499> ;
     bf:heldBy <http://id.loc.gov/rwo/agents/n79117036> .
 ```
