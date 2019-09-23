@@ -18,8 +18,7 @@ This model was greatly informed by earlier efforts from [National Library of Wal
 
 ## Model
 
-file:///home/eben/WebServicesShare/RepositoryServices/Hydra/IMLS_Newspaper_Grant/Project%20documentation/Newspapers-PCDM-Model_2019-09-23_access860.jpg
-
+![Digitized Newspapers PCDM Model Diagram](https://gist.github.com/ebenenglish/fb510f24262b141e5bb04143db66c223#file-newspapers-pcdm-model_2019-09-23_access860-jpg)
 
 ### `NewspaperTitle`
 This is a `pcdm:Object` serving as an abstract intellectual container for one or more issues of a specific newspaper title (e.g. _The Bloom Picayune_). This object serves as a parent for `NewspaperIssue` and `NewspaperContainer` objects.
