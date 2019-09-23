@@ -1,7 +1,10 @@
 ---
 title: Digitized Newspapers
+
 author: Eben English
+
 date: 2017-09-08
+
 profile:
 >organization: Samvera Newspapers Interest Group
 >project: Samvera Newspapers Interest Group
@@ -27,7 +30,12 @@ This object corresponds to a [Collection](http://iiif.io/api/presentation/2.1/#c
 
 ```turtle
 # example RDF graph
-<https://example.org/newspaper_titles/1> a pcdm:Object . 
+<https://example.org/newspaper_titles/1> a pcdm:Object ;
+    dcterms:title "Bloom Picayune" ;
+    dcterms:type <http://id.loc.gov/vocabulary/marcgt/new> ;
+    dcterms:language <http://id.loc.gov/vocabulary/iso639-2/epo> ;
+    identifiers:issn "0000-1111" ;
+    identifiers:lccn "sn98765432" .
 ```
 | Field            | Predicate                | Recommendation | Expected Value        | Obligation |
 | ---------------- | ------------------------ | -------------- | --------------------- | ---------- |
@@ -66,7 +74,10 @@ This object type has no corresponding object in the IIIF Presentation API model.
 ```turtle
 # example RDF graph
 <https://example.org/newspaper_containers/1> a pcdm:Object ;
-    pcdm:memberOf <https://example.org/newspaper_titles/1> .
+    pcdm:memberOf <https://example.org/newspaper_titles/1> ;
+    dcterms:title "New York Herald Tribune" ;
+    dcterms:type <http://id.loc.gov/vocabulary/graphicMaterials/tgm006499> ;
+    bf:heldBy <http://id.loc.gov/rwo/agents/n79117036> .
 ```
 | Field            | Predicate                | Recommendation | Expected Value        | Obligation |
 | ---------------- | ------------------------ | -------------- | --------------------- | ---------- |
@@ -101,7 +112,9 @@ This object corresponds to a [Manifest](http://iiif.io/api/presentation/2.1/#man
 ```turtle
 # example RDF graph
 <https://example.org/newspaper_issues/1> a pcdm:Object ;
-    pcdm:memberOf <https://example.org/newspaper_titles/1> .
+    pcdm:memberOf <https://example.org/newspaper_titles/1> ;
+    dcterms:title "Daily Planet: April 1, 1963" ;
+    dcterms:issued "1963-04-01" .
 ```
 | Field            | Predicate                | Recommendation | Expected Value        | Obligation |
 | ---------------- | ------------------------ | -------------- | --------------------- | ---------- |
@@ -146,7 +159,9 @@ This object corresponds to a [Canvas](http://iiif.io/api/presentation/2.1/#canva
 <https://example.org/newspaper_pages/1> a pcdm:Object ;
     pcdm:memberOf <https://example.org/newspaper_containers/1> ;
     pcdm:memberOf <https://example.org/newspaper_issues/1> ;
-    pcdm:memberOf <https://example.org/newspaper_articles/1> .
+    pcdm:memberOf <https://example.org/newspaper_articles/1> ;
+    dcterms:title "Daily Prophet: December 31, 1999: Page 2" ;
+    oa:textDirection <http://www.w3.org/ns/oa#ltrDirection> .
 ```
 
 | Field            | Predicate                | Recommendation | Expected Value        | Obligation |
@@ -169,7 +184,9 @@ NOTES:
 ```turtle
 # example RDF graph
 <https://example.org/newspaper_page_filesets/1> a pcdm:FileSet ;
-    pcdm:memberOf <https://example.org/newspaper_pages/1> .
+    pcdm:memberOf <https://example.org/newspaper_pages/1> ;
+    dbpedia-owl:height "28872" ;
+    dbpedia-owl:width "18200" .
 ```
 
 | Field            | Predicate                | Recommendation | Expected Value        | Obligation |
@@ -191,7 +208,9 @@ This object corresponds to a [Range](http://iiif.io/api/presentation/2.1/#range)
 ```turtle
 # example RDF graph
 <https://example.org/newspaper_articles/1> a pcdm:Range ;
-    pcdm:memberOf <https://example.org/newspaper_issues/1> .
+    pcdm:memberOf <https://example.org/newspaper_issues/1> ;
+    dcterms:title "Wall Street Mystery Man: Hud Head New to Halls of Power" ;
+    relators:aut "Archer, Amy" .
 ```
 | Field            | Predicate                | Recommendation | Expected Value        | Obligation |
 | ---------------- | ------------------------ | -------------- | --------------------- | ---------- |
