@@ -165,7 +165,7 @@ Different adopters will adopt different conventions for how to use these classes
 
 ### Technical Metadata
 
-The [Technical Metadata Application Profile](https://wiki.duraspace.org/display/samvera/Technical+Metadata+Application+Profile) defines properties for expressing technical metadata about files, etc.  Please use that as a definitive reference and add any comments or make changes directly on that page.
+The [Technical Metadata Application Profile](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405212276/Technical+Metadata+Application+Profile) defines properties for expressing technical metadata about files, etc.  Please use that as a definitive reference and add any comments or make changes directly on that page.
 
 General notes about Technical Metadata:
 
@@ -174,13 +174,13 @@ General notes about Technical Metadata:
 
 ### Rights Metadata
 
-The [Rights Metadata Recommendation](https://wiki.duraspace.org/display/samvera/Rights+Metadata+Recommendation) provides guidelines for recording rights metadata.
+The [Rights Metadata Recommendation](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405212262/Rights+Metadata+Recommendation) provides guidelines for recording rights metadata.
 
 ## Appendix II. Related Resources
 
 The finer points of this model and how to implement it in Fedora 4/LDP are still under active discussion. Below are the current working documents:
 
-* The [Samvera Metadata Interest Group](https://wiki.duraspace.org/display/samvera/Samvera+Metadata+Interest+Group) facilitates discussion of technical, descriptive, and rights metadata, in addition to unresolved structural metadata issues.
+* The [Samvera Metadata Interest Group](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405212126/Samvera+Metadata+Interest+Group) facilitates discussion of technical, descriptive, and rights metadata, in addition to unresolved structural metadata issues.
 * [LDP-PCDM-F4 In Action](https://wiki.duraspace.org/display/FEDORA4x/LDP-PCDM-F4+In+Action) provides a detailed walkthrough of creating PCDM objects and files in Fedora 4 using the LDP protocol.  The walkthrough is also available as a [Github repository](https://github.com/awead/ldp-pcdm) containing the files and shell scripts.
 * [Hydra::PCDM](https://github.com/samvera/hydra-pcdm) - Samvera (formerly Hydra) implementation of the PCDM model.
 
@@ -189,8 +189,8 @@ The finer points of this model and how to implement it in Fedora 4/LDP are still
 This model came out of discussions at HydraConnect 2, which were fleshed out in Google Docs, Github issues, at the Hydra Developers - Making Progress Fall 2014 workshop and Code4Lib 2015. Here are some of the working documents:
 
 * [Hydra Works Shared Modeling (Google Doc)](https://docs.google.com/document/d/1o-Iq1oKN_W5NXXDQC81pxkhibOz_AhZlY7IShxPTR5M/edit)
-* [Hydra::Works Shared Modeling](https://wiki.duraspace.org/display/hydra/Hydra%3A%3AWorks+Shared+Modeling)
-* [Hydra:Works @ Code4Lib Notes](https://wiki.duraspace.org/display/hydra/Hydra%3AWorks+@+Code4Lib+Notes)
+* [Hydra::Works Shared Modeling](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405211877/Hydra%2BWorks%2BShared%2BModeling)
+* [Hydra:Works @ Code4Lib Notes](https://samvera.atlassian.net/wiki/spaces/samvera/pages/405210622/Hydra%2BWorks%2BCode4Lib%2BNotes)
 * [Hydra::Works Github Repository (see Issues in particular where much of the initial discussions took place)](https://github.com/projecthydra-labs/hydra-works)
 * [Fedora Works in Fedora4 (Google Doc)](https://docs.google.com/document/d/1RI8aX8XQEk-30-Ht-DaPF5nz_VtI1-eqxUuDvF3nhv0/edit#heading=h.df8ei54bvt48)
 * [Fedora Works Examples](https://docs.google.com/spreadsheets/d/1zjADeZtD4cbp1F7ijjtndtwhT3OdqCPPh0x4Jnv9C0k/edit)
