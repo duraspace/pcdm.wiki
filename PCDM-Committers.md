@@ -2,7 +2,7 @@
 - [Esmé Cowles](https://github.com/escowles)
 - [Karen Estlund](https://github.com/kestlund)
 - [Christina Harlow](https://github.com/cmh2166)
-- [Tamsin Johnson](https://github.com/no-reply)
+- [Tamsin Woo](https://github.com/no-reply)
 - [María A. Matienzo](https://github.com/anarchivist)
 - [Danny Lamb](https://github.com/dannylamb/)
 - [Lynette Rayle](https://github.com/elrayle)
