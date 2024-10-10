@@ -30,7 +30,7 @@ PCDM has a broad community of supporters who have contributed to PCDM through us
 1. [Eric James](https://github.com/yulgit1)
 1. [Rick Johnson](https://github.com/rickjohnson)
 1. [Ryan Johnson](https://github.com/remerjohnson)
-1. [Tamsin Johnson](https://github.com/no-reply)
+1. [Tamsin Woo](https://github.com/no-reply)
 1. [Michael Klein](https://github.com/mbklein)
 1. [Matt LaChance](https://github.com/daaang)
 1. [Daniel Lamb](https://github.com/daniel-dgi)
